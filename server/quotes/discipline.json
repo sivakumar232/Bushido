@@ -1,0 +1,509 @@
+{
+  "discipline_quotes": [
+    {
+      "id": 1,
+      "quote": "Discipline is the bridge between goals and accomplishment.",
+      "author": "Jim Rohn"
+    },
+    {
+      "id": 2,
+      "quote": "The first and best victory is to conquer self.",
+      "author": "Plato"
+    },
+    {
+      "id": 3,
+      "quote": "We all have dreams. But in order to make dreams come into reality, it takes an awful lot of determination, self-discipline, and effort.",
+      "author": "Jesse Owens"
+    },
+    {
+      "id": 4,
+      "quote": "Discipline is doing what needs to be done even when you don't want to do it.",
+      "author": "Anonymous"
+    },
+    {
+      "id": 5,
+      "quote": "Without self-discipline, success is impossible, period.",
+      "author": "Lou Holtz"
+    },
+    {
+      "id": 6,
+      "quote": "Success is nothing more than a few simple disciplines, practiced every day.",
+      "author": "Jim Rohn"
+    },
+    {
+      "id": 7,
+      "quote": "The only discipline that lasts is self-discipline.",
+      "author": "Bun B"
+    },
+    {
+      "id": 8,
+      "quote": "The price of discipline is always less than the pain of regret.",
+      "author": "Nido Qubein"
+    },
+    {
+      "id": 9,
+      "quote": "Discipline is choosing between what you want now and what you want most.",
+      "author": "Abraham Lincoln (Attributed)"
+    },
+    {
+      "id": 10,
+      "quote": "The ability to discipline yourself to delay gratification in the short term in order to enjoy greater rewards in the long term is the indispensable prerequisite for success.",
+      "author": "Brian Tracy"
+    },
+    {
+      "id": 11,
+      "quote": "Mental toughness is a lifestyle. It’s daily discipline.",
+      "author": "Tony Stovall"
+    },
+    {
+      "id": 12,
+      "quote": "It is better to conquer yourself than to win a thousand battles.",
+      "author": "Buddha"
+    },
+    {
+      "id": 13,
+      "quote": "Self-discipline begins with the mastery of thought.",
+      "author": "Napoleon Hill"
+    },
+    {
+      "id": 14,
+      "quote": "A truly disciplined person will not be distracted by the things they dislike about the process.",
+      "author": "James Clear"
+    },
+    {
+      "id": 15,
+      "quote": "Seek self-control as an anchor to your soul.",
+      "author": "Heraclitus"
+    },
+    {
+      "id": 16,
+      "quote": "Discipline equals freedom.",
+      "author": "Jocko Willink"
+    },
+    {
+      "id": 17,
+      "quote": "Lack of direction, not lack of time, is the problem. We all have twenty-four hour days.",
+      "author": "Zig Ziglar"
+    },
+    {
+      "id": 18,
+      "quote": "Discipline is remembering what you want.",
+      "author": "David Allen"
+    },
+    {
+      "id": 19,
+      "quote": "The successful warrior is the average man, with laser-like focus.",
+      "author": "Bruce Lee"
+    },
+    {
+      "id": 20,
+      "quote": "The greatest lesson in life is to know that even fools are right sometimes.",
+      "author": "Winston Churchill"
+    },
+    {
+      "id": 21,
+      "quote": "The foundation of a good life is discipline.",
+      "author": "Peter Drucker"
+    },
+    {
+      "id": 22,
+      "quote": "Happiness is dependent upon self-discipline. We are the only obstacle to our happiness.",
+      "author": "Unknown"
+    },
+    {
+      "id": 23,
+      "quote": "The body achieves what the mind believes, but only through discipline.",
+      "author": "Unknown"
+    },
+    {
+      "id": 24,
+      "quote": "Willpower is the muscle of the mind. It is developed through discipline.",
+      "author": "Unknown"
+    },
+    {
+      "id": 25,
+      "quote": "The problem with lack of discipline is that it keeps us from what is possible.",
+      "author": "Jim Rohn"
+    },
+    {
+      "id": 26,
+      "quote": "Self-respect is the root of all discipline.",
+      "author": "Abraham Joshua Heschel"
+    },
+    {
+      "id": 27,
+      "quote": "Discipline is the soul of an army. It makes small numbers formidable; procures success to the weak, and esteem to all.",
+      "author": "George Washington"
+    },
+    {
+      "id": 28,
+      "quote": "Discipline is the engine of achievement.",
+      "author": "Unknown"
+    },
+    {
+      "id": 29,
+      "quote": "Discipline is not an restriction, but a refinement.",
+      "author": "Unknown"
+    },
+    {
+      "id": 30,
+      "quote": "You can never conquer the mountain if you are still afraid of the climb. Discipline makes the climb possible.",
+      "author": "Unknown"
+    },
+    {
+      "id": 31,
+      "quote": "Freedom is the by-product of self-control.",
+      "author": "Unknown"
+    },
+    {
+      "id": 32,
+      "quote": "Discipline is the sustained effort to keep the focus where it belongs.",
+      "author": "Unknown"
+    },
+    {
+      "id": 33,
+      "quote": "The path to greatness is paved with discipline.",
+      "author": "Unknown"
+    },
+    {
+      "id": 34,
+      "quote": "Discipline is just doing the thing you hate to do, but do it as if you love it.",
+      "author": "Mike Tyson"
+    },
+    {
+      "id": 35,
+      "quote": "It’s not what we do once in a while that shapes our lives. It’s what we do consistently.",
+      "author": "Tony Robbins"
+    },
+    {
+      "id": 36,
+      "quote": "Your life is a reflection of how effectively you manage your choices and how well you practice self-discipline.",
+      "author": "Elizabeth George"
+    },
+    {
+      "id": 37,
+      "quote": "The more you exercise your mind, the more strength you gain to control your life.",
+      "author": "Unknown"
+    },
+    {
+      "id": 38,
+      "quote": "Discipline imposed from the outside eventually becomes discipline from the inside.",
+      "author": "Stephen Covey"
+    },
+    {
+      "id": 39,
+      "quote": "Concentration and mental toughness are the margins of victory.",
+      "author": "Bill Russell"
+    },
+    {
+      "id": 40,
+      "quote": "Focus on the process, not the outcome.",
+      "author": "Unknown"
+    },
+    {
+      "id": 41,
+      "quote": "The key to success is to focus our conscious mind on things we desire, not things we fear.",
+      "author": "Brian Tracy"
+    },
+    {
+      "id": 42,
+      "quote": "Where attention goes, energy flows and results show.",
+      "author": "T. Harv Eker"
+    },
+    {
+      "id": 43,
+      "quote": "A man without a goal is like a ship without a rudder.",
+      "author": "Thomas Carlyle"
+    },
+    {
+      "id": 44,
+      "quote": "Discipline is the ability to choose and then act upon that choice.",
+      "author": "Unknown"
+    },
+    {
+      "id": 45,
+      "quote": "With self-discipline, all things are possible.",
+      "author": "Theodore Roosevelt"
+    },
+    {
+      "id": 46,
+      "quote": "Simplicity and focus is the new smart.",
+      "author": "Unknown"
+    },
+    {
+      "id": 47,
+      "quote": "A clear vision, backed by definite plans, gives you a feeling of confidence and personal power.",
+      "author": "Brian Tracy"
+    },
+    {
+      "id": 48,
+      "quote": "Energy and persistence conquer all things.",
+      "author": "Benjamin Franklin"
+    },
+    {
+      "id": 49,
+      "quote": "Discipline is simply the practice of making promises to yourself and keeping them.",
+      "author": "Unknown"
+    },
+    {
+      "id": 50,
+      "quote": "The true test of character is not how much we know how to do, but how we behave when we don't know what to do.",
+      "author": "John Holt"
+    },
+    {
+      "id": 51,
+      "quote": "Self-mastery is the ultimate success.",
+      "author": "Unknown"
+    },
+    {
+      "id": 52,
+      "quote": "Discipline is the refinement of ambition.",
+      "author": "Unknown"
+    },
+    {
+      "id": 53,
+      "quote": "It is not enough to be busy; so are the ants. The question is: What are we busy about?",
+      "author": "Henry David Thoreau"
+    },
+    {
+      "id": 54,
+      "quote": "The man who can’t obey himself will be commanded.",
+      "author": "Friedrich Nietzsche"
+    },
+    {
+      "id": 55,
+      "quote": "Discipline is what it takes to start; habit is what it takes to finish.",
+      "author": "Unknown"
+    },
+    {
+      "id": 56,
+      "quote": "Your level of success is determined by your level of self-discipline and perseverance.",
+      "author": "Unknown"
+    },
+    {
+      "id": 57,
+      "quote": "Self-control is a journey, not a destination.",
+      "author": "Unknown"
+    },
+    {
+      "id": 58,
+      "quote": "The greatest enemy of a good plan is the dream of a perfect plan.",
+      "author": "Carl von Clausewitz"
+    },
+    {
+      "id": 59,
+      "quote": "The successful man is the one who finds out what is the matter with his business before his competitors do.",
+      "author": "Unknown"
+    },
+    {
+      "id": 60,
+      "quote": "The harder the conflict, the more glorious the triumph. What we obtain too cheap, we esteem too lightly.",
+      "author": "Thomas Paine"
+    },
+    {
+      "id": 61,
+      "quote": "Motivation gets you started, but habit keeps you going.",
+      "author": "Jim Ryun"
+    },
+    {
+      "id": 62,
+      "quote": "Discipline is the constant effort to do things right.",
+      "author": "Unknown"
+    },
+    {
+      "id": 63,
+      "quote": "Discipline is merely a set of habits that you practice every day.",
+      "author": "Unknown"
+    },
+    {
+      "id": 64,
+      "quote": "The difference between who you are and who you want to be is what you do.",
+      "author": "Charles Duhigg"
+    },
+    {
+      "id": 65,
+      "quote": "You must gain control over your money or the lack of it will forever control you.",
+      "author": "Dave Ramsey"
+    },
+    {
+      "id": 66,
+      "quote": "Self-discipline is feeling the pain of the short-term goal for the pleasure of the long-term goal.",
+      "author": "Unknown"
+    },
+    {
+      "id": 67,
+      "quote": "If we could all just discipline ourselves to be kind, the world would be a better place.",
+      "author": "Unknown"
+    },
+    {
+      "id": 68,
+      "quote": "Focusing is about saying No.",
+      "author": "Steve Jobs"
+    },
+    {
+      "id": 69,
+      "quote": "Where your attention is, there is your energy.",
+      "author": "Lao Tzu"
+    },
+    {
+      "id": 70,
+      "quote": "The only discipline that is beneficial is self-discipline.",
+      "author": "B.C. Forbes"
+    },
+    {
+      "id": 71,
+      "quote": "When you are unwilling to put in the work, you are selling your future short.",
+      "author": "Unknown"
+    },
+    {
+      "id": 72,
+      "quote": "Discipline is the foundation upon which all success is built.",
+      "author": "Unknown"
+    },
+    {
+      "id": 73,
+      "quote": "It is not the critic who counts; not the man who points out how the strong man stumbles.",
+      "author": "Theodore Roosevelt"
+    },
+    {
+      "id": 74,
+      "quote": "Do not bite at the bait of pleasure till you know there is no hook beneath it.",
+      "author": "Thomas Jefferson"
+    },
+    {
+      "id": 75,
+      "quote": "Success is the sum of small efforts, repeated day-in and day-out.",
+      "author": "Robert Collier"
+    },
+    {
+      "id": 76,
+      "quote": "Discipline is the careful removal of all the distractions.",
+      "author": "Unknown"
+    },
+    {
+      "id": 77,
+      "quote": "You get what you focus on, so focus on what you want.",
+      "author": "Unknown"
+    },
+    {
+      "id": 78,
+      "quote": "Control your own destiny or someone else will.",
+      "author": "Jack Welch"
+    },
+    {
+      "id": 79,
+      "quote": "The highest possible stage in moral culture is when we recognize that we ought to control our thoughts.",
+      "author": "Charles Darwin"
+    },
+    {
+      "id": 80,
+      "quote": "Self-command is the main key to success.",
+      "author": "Unknown"
+    },
+    {
+      "id": 81,
+      "quote": "Discipline is remembering what you want.",
+      "author": "Unknown"
+    },
+    {
+      "id": 82,
+      "quote": "The disciplined investor is his own best ally.",
+      "author": "Unknown"
+    },
+    {
+      "id": 83,
+      "quote": "A quiet mind is a disciplined mind, and a disciplined mind is a happy mind.",
+      "author": "Unknown"
+    },
+    {
+      "id": 84,
+      "quote": "The true measure of a man is how he treats someone who can do him absolutely no good.",
+      "author": "Samuel Johnson"
+    },
+    {
+      "id": 85,
+      "quote": "Discipline is simply the effort to keep the focus where it belongs.",
+      "author": "Unknown"
+    },
+    {
+      "id": 86,
+      "quote": "If you don't make time for exercise, you'll probably have to make time for illness.",
+      "author": "Robin Sharma"
+    },
+    {
+      "id": 87,
+      "quote": "You are a product of your decisions, not your circumstances.",
+      "author": "Stephen Covey"
+    },
+    {
+      "id": 88,
+      "quote": "The highest reward for a person’s toil is not what they get for it, but what they become by it.",
+      "author": "John Ruskin"
+    },
+    {
+      "id": 89,
+      "quote": "The greatest challenge in life is discovering who you are. The second greatest is being happy with what you find.",
+      "author": "Unknown"
+    },
+    {
+      "id": 90,
+      "quote": "The only limit to our realization of tomorrow will be our doubts of today.",
+      "author": "Franklin D. Roosevelt"
+    },
+    {
+      "id": 91,
+      "quote": "Discipline is simply the practice of keeping your promises to yourself.",
+      "author": "Unknown"
+    },
+    {
+      "id": 92,
+      "quote": "The difference between the impossible and the possible lies in a man's determination.",
+      "author": "Tommy Lasorda"
+    },
+    {
+      "id": 93,
+      "quote": "You get in life what you have the courage to ask for.",
+      "author": "Oprah Winfrey"
+    },
+    {
+      "id": 94,
+      "quote": "The future depends on what you do today.",
+      "author": "Mahatma Gandhi"
+    },
+    {
+      "id": 95,
+      "quote": "Discipline is not about punishment; it's about development.",
+      "author": "Unknown"
+    },
+    {
+      "id": 96,
+      "quote": "The foundation of inner peace is based on self-discipline.",
+      "author": "Unknown"
+    },
+    {
+      "id": 97,
+      "quote": "Where there is no struggle, there is no strength.",
+      "author": "Oprah Winfrey"
+    },
+    {
+      "id": 98,
+      "quote": "What we plant in the soil of contemplation, we shall reap in the harvest of action.",
+      "author": "Meister Eckhart"
+    },
+    {
+      "id": 99,
+      "quote": "A river cuts through rock not because of its power but because of its persistence.",
+      "author": "Jim Watkins"
+    },
+    {
+      "id": 100,
+      "quote": "It is not the strongest of the species that survives, nor the most intelligent that survives. It is the one that is most adaptable to change.",
+      "author": "Charles Darwin"
+    },
+    {
+      "id": 101,
+      "quote": "Great spirits have always encountered violent opposition from mediocre minds.",
+      "author": "Albert Einstein"
+    }
+  ]
+}

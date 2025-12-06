@@ -1,0 +1,504 @@
+{
+  "funny_quotes": [
+    {
+      "id": 1,
+      "quote": "I used to jog, but the ice cubes kept falling out of my glass.",
+      "author": "Graig Kinzer"
+    },
+    {
+      "id": 2,
+      "quote": "I am not arguing. I am simply explaining why I am right.",
+      "author": "Unknown"
+    },
+    {
+      "id": 3,
+      "quote": "Behind every great man is a woman rolling her eyes.",
+      "author": "Jim Carrey"
+    },
+    {
+      "id": 4,
+      "quote": "I'm writing a book. I've got the page numbers done.",
+      "author": "Steven Wright"
+    },
+    {
+      "id": 5,
+      "quote": "If you think nobody cares if you’re alive, try missing a couple of car payments.",
+      "author": "Kin Hubbard"
+    },
+    {
+      "id": 6,
+      "quote": "Alcohol may be man's worst enemy, but the Bible says love your enemy.",
+      "author": "Frank Sinatra"
+    },
+    {
+      "id": 7,
+      "quote": "I told my wife she was drawing her eyebrows too high. She looked surprised.",
+      "author": "Various Comedians"
+    },
+    {
+      "id": 8,
+      "quote": "I always wanted to be somebody, but now I realize I should have been more specific.",
+      "author": "Lily Tomlin"
+    },
+    {
+      "id": 9,
+      "quote": "The surest sign that intelligent life exists elsewhere in the universe is that it has never tried to contact us.",
+      "author": "Bill Watterson (Calvin and Hobbes)"
+    },
+    {
+      "id": 10,
+      "quote": "I can resist everything except temptation.",
+      "author": "Oscar Wilde"
+    },
+    {
+      "id": 11,
+      "quote": "Do not take life too seriously. You will never get out of it alive.",
+      "author": "Elbert Hubbard"
+    },
+    {
+      "id": 12,
+      "quote": "If you can't be a good example, then you'll just have to be a horrible warning.",
+      "author": "Catherine Aird"
+    },
+    {
+      "id": 13,
+      "quote": "When your mother asks, 'Do you want a piece of advice?' it's a mere formality. It doesn't matter if you answer yes or no. You're going to get it anyway.",
+      "author": "Erma Bombeck"
+    },
+    {
+      "id": 14,
+      "quote": "I have not failed. I've just found 10,000 ways that won't work.",
+      "author": "Thomas A. Edison (Often used sarcastically)"
+    },
+    {
+      "id": 15,
+      "quote": "Always borrow money from a pessimist. They’ll never expect it back.",
+      "author": "Oscar Wilde"
+    },
+    {
+      "id": 16,
+      "quote": "The trouble with having an open mind, of course, is that people will insist on coming along and trying to put things in it.",
+      "author": "Terry Pratchett"
+    },
+    {
+      "id": 17,
+      "quote": "I'm only responsible for what I say, not for what you understand.",
+      "author": "Unknown"
+    },
+    {
+      "id": 18,
+      "quote": "Worrying works. 99% of the things I worry about never happen.",
+      "author": "Unknown"
+    },
+    {
+      "id": 19,
+      "quote": "When you’re dead, you don’t know you’re dead. It’s only painful for others. The same thing applies when you’re stupid.",
+      "author": "Ricky Gervais"
+    },
+    {
+      "id": 20,
+      "quote": "I intend to live forever, or die trying.",
+      "author": "Groucho Marx"
+    },
+    {
+      "id": 21,
+      "quote": "My imaginary friend thinks I have serious mental problems.",
+      "author": "Unknown"
+    },
+    {
+      "id": 22,
+      "quote": "If at first you don't succeed, then perhaps trying skydiving wasn't such a good idea.",
+      "author": "Steven Wright"
+    },
+    {
+      "id": 23,
+      "quote": "I don’t suffer from insanity. I enjoy every minute of it.",
+      "author": "Unknown"
+    },
+    {
+      "id": 24,
+      "quote": "Why do they call it 'rush hour' when nothing moves?",
+      "author": "Robin Williams"
+    },
+    {
+      "id": 25,
+      "quote": "Honesty is the best policy—when there is money in it.",
+      "author": "Mark Twain"
+    },
+    {
+      "id": 26,
+      "quote": "My therapist told me the way to achieve true inner peace is to finish what I start. So far, I've finished two bags of M&Ms and a chocolate cake. I feel better already.",
+      "author": "Dave Barry"
+    },
+    {
+      "id": 27,
+      "quote": "If you are too open-minded, your brains will fall out.",
+      "author": "Unknown"
+    },
+    {
+      "id": 28,
+      "quote": "Some cause happiness wherever they go; others whenever they go.",
+      "author": "Oscar Wilde"
+    },
+    {
+      "id": 29,
+      "quote": "My wallet is like an onion. When I open it, I cry.",
+      "author": "Unknown"
+    },
+    {
+      "id": 30,
+      "quote": "The road to success is always under construction.",
+      "author": "Arnold Palmer"
+    },
+    {
+      "id": 31,
+      "quote": "Before you criticize someone, you should walk a mile in their shoes. That way, when you criticize them, you are a mile away and you have their shoes.",
+      "author": "Jack Handey"
+    },
+    {
+      "id": 32,
+      "quote": "I'm not clumsy. The floor just hates me, the tables and chairs are bullies, and the walls get in my way.",
+      "author": "Unknown"
+    },
+    {
+      "id": 33,
+      "quote": "The difference between a democracy and a dictatorship is that in a democracy you vote first and take orders later; in a dictatorship you don't have to waste your time voting.",
+      "author": "Charles Bukowski"
+    },
+    {
+      "id": 34,
+      "quote": "My fake plants died because I forgot to pretend to water them.",
+      "author": "Mitch Hedberg"
+    },
+    {
+      "id": 35,
+      "quote": "The best way to cheer yourself up is to try to cheer somebody else up.",
+      "author": "Mark Twain (Used ironically in context)"
+    },
+    {
+      "id": 36,
+      "quote": "Why is there an expiration date on sour cream? What's going to happen, it's going to get more sour?",
+      "author": "Steven Wright"
+    },
+    {
+      "id": 37,
+      "quote": "Never follow anyone else's path unless you're in the woods and you're lost and you see a path. Then by all means follow that path.",
+      "author": "Ellen DeGeneres"
+    },
+    {
+      "id": 38,
+      "quote": "A bank is a place that will lend you money if you can prove that you don't need it.",
+      "author": "Bob Hope"
+    },
+    {
+      "id": 39,
+      "quote": "I want to die peacefully in my sleep, like my grandfather... Not screaming and yelling like the passengers in his car.",
+      "author": "Bob Monkhouse"
+    },
+    {
+      "id": 40,
+      "quote": "People say, 'But you're a comedian, you must be fun at parties.' I'm like, 'Yeah, if you're into watching someone slowly descend into social anxiety.'",
+      "author": "Stand-up Comedian Joke"
+    },
+    {
+      "id": 41,
+      "quote": "It is a scientific fact that your body will not absorb cholesterol if you eat it off a stranger's plate.",
+      "author": "Dave Barry"
+    },
+    {
+      "id": 42,
+      "quote": "Common sense is like deodorant. The people who need it most never use it.",
+      "author": "Unknown"
+    },
+    {
+      "id": 43,
+      "quote": "I love mankind... it's people I can't stand.",
+      "author": "Charles M. Schulz (Linus van Pelt)"
+    },
+    {
+      "id": 44,
+      "quote": "If you let my daughter go now, that'll be the end of it. I will not look for you, I will not pursue you. But if you don't, I will look for you, I will find you, and I will kill you... maybe.",
+      "author": "Liam Neeson (Parody of Taken)"
+    },
+    {
+      "id": 45,
+      "quote": "I hate when I’m singing along to a song and the artist gets the words wrong.",
+      "author": "Unknown"
+    },
+    {
+      "id": 46,
+      "quote": "If you woke up this morning and could think, you're better off than 99% of the people in the world. If you could read this, you're even better off.",
+      "author": "Unknown (Often used ironically)"
+    },
+    {
+      "id": 47,
+      "quote": "When life gives you lemons, squirt someone in the eye.",
+      "author": "Cathy Guisewite"
+    },
+    {
+      "id": 48,
+      "quote": "The trouble with the world is that the stupid are cocksure and the intelligent are full of doubt.",
+      "author": "Bertrand Russell (Funny in its pessimism)"
+    },
+    {
+      "id": 49,
+      "quote": "I was born to make mistakes, not to fake perfection.",
+      "author": "Drake (Used humorously out of context)"
+    },
+    {
+      "id": 50,
+      "quote": "Why is 'abbreviated' such a long word?",
+      "author": "Unknown"
+    },
+    {
+      "id": 51,
+      "quote": "I saw a man walking down the street with a briefcase, and I thought, 'That guy is going places.' Then I saw him trip on a curb, and I realized he was just going down.",
+      "author": "Unknown"
+    },
+    {
+      "id": 52,
+      "quote": "Always remember that you are absolutely unique. Just like everyone else.",
+      "author": "Margaret Mead"
+    },
+    {
+      "id": 53,
+      "quote": "Be yourself; everyone else is already taken.",
+      "author": "Oscar Wilde"
+    },
+    {
+      "id": 54,
+      "quote": "I’m in shape. Round is a shape.",
+      "author": "Unknown"
+    },
+    {
+      "id": 55,
+      "quote": "If you can't convince them, confuse them.",
+      "author": "Harry S. Truman"
+    },
+    {
+      "id": 56,
+      "quote": "I generally avoid temptation unless I can't resist it.",
+      "author": "Mae West"
+    },
+    {
+      "id": 57,
+      "quote": "Doing nothing is hard, you never know when you're done.",
+      "author": "Leslie Nielsen"
+    },
+    {
+      "id": 58,
+      "quote": "Trying to please everybody is like trying to nail Jell-O to a tree.",
+      "author": "Unknown"
+    },
+    {
+      "id": 59,
+      "quote": "Money talks... but all mine ever says is goodbye.",
+      "author": "Unknown"
+    },
+    {
+      "id": 60,
+      "quote": "I’m not lazy, I’m in energy-saving mode.",
+      "author": "Unknown"
+    },
+    {
+      "id": 61,
+      "quote": "My doctor told me that jogging could add years to my life. He was right. I get an extra four years just by being a jerk.",
+      "author": "Unknown"
+    },
+    {
+      "id": 62,
+      "quote": "Don’t worry about the world coming to an end today. It is already tomorrow in Australia.",
+      "author": "Charles Schulz"
+    },
+    {
+      "id": 63,
+      "quote": "I walk around like everything is fine, but deep down, inside my shoe, my sock is sliding off.",
+      "author": "Unknown"
+    },
+    {
+      "id": 64,
+      "quote": "Eighty percent of success is showing up.",
+      "author": "Woody Allen"
+    },
+    {
+      "id": 65,
+      "quote": "Get your facts first, then you can distort them as you please.",
+      "author": "Mark Twain"
+    },
+    {
+      "id": 66,
+      "quote": "I have a lot of growing up to do. I realized that the other day inside my fort.",
+      "author": "Unknown"
+    },
+    {
+      "id": 67,
+      "quote": "When in doubt, wear red.",
+      "author": "Bill Blass (Used comically for life advice)"
+    },
+    {
+      "id": 68,
+      "quote": "Tact is the ability to tell someone to go to hell in such a way that they look forward to the trip.",
+      "author": "Winston Churchill"
+    },
+    {
+      "id": 69,
+      "quote": "Never put off till tomorrow what may be done day after tomorrow just as well.",
+      "author": "Mark Twain"
+    },
+    {
+      "id": 70,
+      "quote": "My life has a superb cast but I can't figure out the plot.",
+      "author": "Ashleigh Brilliant"
+    },
+    {
+      "id": 71,
+      "quote": "Life is hard. After all, it kills you.",
+      "author": "Katharine Hepburn"
+    },
+    {
+      "id": 72,
+      "quote": "I'm a great believer in luck, and I find the harder I work the more I have of it.",
+      "author": "Thomas Jefferson (Used sarcastically in modern context)"
+    },
+    {
+      "id": 73,
+      "quote": "A clear conscience is usually the sign of a bad memory.",
+      "author": "Steven Wright"
+    },
+    {
+      "id": 74,
+      "quote": "I didn't fail the test. I just found 100 ways to do it wrong.",
+      "author": "Benjamin Franklin (Parody of famous quotes)"
+    },
+    {
+      "id": 75,
+      "quote": "You can’t have everything. Where would you put it?",
+      "author": "Steven Wright"
+    },
+    {
+      "id": 76,
+      "quote": "If you don't know where you are going, any road will get you there.",
+      "author": "Lewis Carroll (Used comically for poor planning)"
+    },
+    {
+      "id": 77,
+      "quote": "The key to immortality is first living a life worth remembering.",
+      "author": "Bruce Lee (Used ironically in context of procrastination)"
+    },
+    {
+      "id": 78,
+      "quote": "My pessimism extends to the grave. The bath water is always too cold or too hot, and the book I want is never the one I brought.",
+      "author": "Evelyn Waugh"
+    },
+    {
+      "id": 79,
+      "quote": "Reality is just a crutch for people who can't handle drugs.",
+      "author": "Robin Williams"
+    },
+    {
+      "id": 80,
+      "quote": "The early bird gets the worm, but the second mouse gets the cheese.",
+      "author": "Willie Nelson"
+    },
+    {
+      "id": 81,
+      "quote": "Never interrupt your enemy when he is making a mistake.",
+      "author": "Napoleon Bonaparte (Funny in a dark humor sense)"
+    },
+    {
+      "id": 82,
+      "quote": "The only time I set the bar low is for limbo.",
+      "author": "Demetri Martin"
+    },
+    {
+      "id": 83,
+      "quote": "I always arrive late at the office, but I make up for it by leaving early.",
+      "author": "Charles Lamb"
+    },
+    {
+      "id": 84,
+      "quote": "I haven't slept for ten days, because that would be too long.",
+      "author": "Mitch Hedberg"
+    },
+    {
+      "id": 85,
+      "quote": "The problem with the rat race is that even if you win, you're still a rat.",
+      "author": "Lily Tomlin"
+    },
+    {
+      "id": 86,
+      "quote": "Before you criticize a man, walk a mile in his shoes. That way, when you criticize him, you're a mile away and you have his shoes.",
+      "author": "Steve Martin"
+    },
+    {
+      "id": 87,
+      "quote": "I'm such a big believer in right place, right time, that I'm considering becoming a watch.",
+      "author": "Unknown"
+    },
+    {
+      "id": 88,
+      "quote": "The best revenge is massive success.",
+      "author": "Frank Sinatra (Used satirically)"
+    },
+    {
+      "id": 89,
+      "quote": "Friends buy you food. Best friends eat your food.",
+      "author": "Unknown"
+    },
+    {
+      "id": 90,
+      "quote": "I am thankful for laughter, except when milk comes out of my nose.",
+      "author": "Woody Allen"
+    },
+    {
+      "id": 91,
+      "quote": "If you want to be happy, be.",
+      "author": "Leo Tolstoy (Used ironically for simplicity)"
+    },
+    {
+      "id": 92,
+      "quote": "Behind every successful man is a confused woman wondering where she went wrong.",
+      "author": "Unknown"
+    },
+    {
+      "id": 93,
+      "quote": "I believe that if life gives you lemons, you should make lemonade... And try to find somebody whose life has given them vodka, and have a party.",
+      "author": "Ron White"
+    },
+    {
+      "id": 94,
+      "quote": "There are three kinds of people: those who can count and those who can't.",
+      "author": "Unknown"
+    },
+    {
+      "id": 95,
+      "quote": "It is a mistake to think you can solve any major problems just with potatoes.",
+      "author": "Douglas Adams"
+    },
+    {
+      "id": 96,
+      "quote": "I don't need a weapon, I have myself.",
+      "author": "Spike Spiegel (Used comically out of context)"
+    },
+    {
+      "id": 97,
+      "quote": "If you could only look inside my head, you'd find a cat playing the drums.",
+      "author": "Unknown"
+    },
+    {
+      "id": 98,
+      "quote": "I'm glad I don't have to kill myself to see what happens in the next life.",
+      "author": "George Carlin"
+    },
+    {
+      "id": 99,
+      "quote": "You can always tell a lot about a person by the way they handle three things: a rainy day, lost luggage, and tangled Christmas tree lights.",
+      "author": "Maya Angelou (Used satirically for everyday life)"
+    },
+    {
+      "id": 100,
+      "quote": "I'm so poor I can't even afford to pay attention.",
+      "author": "Unknown"
+    }
+  ]
+}

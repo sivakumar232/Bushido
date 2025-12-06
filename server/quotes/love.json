@@ -1,0 +1,529 @@
+{
+  "love_quotes": [
+    {
+      "id": 1,
+      "quote": "The best thing to hold onto in life is each other.",
+      "author": "Audrey Hepburn"
+    },
+    {
+      "id": 2,
+      "quote": "You know you're in love when you can't fall asleep because reality is finally better than your dreams.",
+      "author": "Dr. Seuss"
+    },
+    {
+      "id": 3,
+      "quote": "I swear I couldn't love you more than I do right now, and yet I know I will tomorrow.",
+      "author": "Leo Christopher"
+    },
+    {
+      "id": 4,
+      "quote": "I love you, not only for what you are, but for what I am when I am with you.",
+      "author": "Roy Croft"
+    },
+    {
+      "id": 5,
+      "quote": "To the world, you may be one person, but to one person you are the world.",
+      "author": "Bill Wilson"
+    },
+    {
+      "id": 6,
+      "quote": "We loved with a love that was more than love.",
+      "author": "Edgar Allan Poe"
+    },
+    {
+      "id": 7,
+      "quote": "To love is nothing. To be loved is something. But to love and be loved, that’s everything.",
+      "author": "T. Tolis"
+    },
+    {
+      "id": 8,
+      "quote": "The greatest happiness of life is the conviction that we are loved; loved for ourselves, or rather, loved in spite of ourselves.",
+      "author": "Victor Hugo"
+    },
+    {
+      "id": 9,
+      "quote": "If I had a flower for every time I thought of you… I could walk through my garden forever.",
+      "author": "Alfred Lord Tennyson"
+    },
+    {
+      "id": 10,
+      "quote": "Love is composed of a single soul inhabiting two bodies.",
+      "author": "Aristotle"
+    },
+    {
+      "id": 11,
+      "quote": "I would rather spend one lifetime with you, than face all the ages of this world alone.",
+      "author": "J.R.R. Tolkien"
+    },
+    {
+      "id": 12,
+      "quote": "He's more myself than I am. Whatever souls are made of, his and mine are the same.",
+      "author": "Emily Brontë"
+    },
+    {
+      "id": 13,
+      "quote": "A single rose can be my garden… a single friend, my world.",
+      "author": "Leo Buscaglia"
+    },
+    {
+      "id": 14,
+      "quote": "Love recognizes no barriers. It jumps hurdles, leaps fences, penetrates walls to arrive at its destination full of hope.",
+      "author": "Maya Angelou"
+    },
+    {
+      "id": 15,
+      "quote": "Where there is love there is life.",
+      "author": "Mahatma Gandhi"
+    },
+    {
+      "id": 16,
+      "quote": "The greatest thing you'll ever learn is just to love and be loved in return.",
+      "author": "Eden Ahbez (from 'Nature Boy')"
+    },
+    {
+      "id": 17,
+      "quote": "We are most alive when we're in love.",
+      "author": "John Updike"
+    },
+    {
+      "id": 18,
+      "quote": "The best and most beautiful things in this world cannot be seen or even heard, but must be felt with the heart.",
+      "author": "Helen Keller"
+    },
+    {
+      "id": 19,
+      "quote": "We accept the love we think we deserve.",
+      "author": "Stephen Chbosky"
+    },
+    {
+      "id": 20,
+      "quote": "There is only one happiness in this life, to love and be loved.",
+      "author": "George Sand"
+    },
+    {
+      "id": 21,
+      "quote": "You don’t marry someone you can live with—you marry the person who you cannot live without.",
+      "author": "Unknown"
+    },
+    {
+      "id": 22,
+      "quote": "Love is the flower; you've got to let it grow.",
+      "author": "John Lennon"
+    },
+    {
+      "id": 23,
+      "quote": "Being deeply loved by someone gives you strength, while loving someone deeply gives you courage.",
+      "author": "Lao Tzu"
+    },
+    {
+      "id": 24,
+      "quote": "If you live to be a hundred, I want to live to be a hundred minus one day so I never have to live without you.",
+      "author": "A.A. Milne (Winnie-the-Pooh)"
+    },
+    {
+      "id": 25,
+      "quote": "The heart has its reasons which reason knows not.",
+      "author": "Blaise Pascal"
+    },
+    {
+      "id": 26,
+      "quote": "In your light I learn how to love. In your beauty, how to make poems.",
+      "author": "Rumi"
+    },
+    {
+      "id": 27,
+      "quote": "All, everything that I understand, I understand only because I love.",
+      "author": "Leo Tolstoy"
+    },
+    {
+      "id": 28,
+      "quote": "The madness of love is the greatest of heaven's blessings.",
+      "author": "Plato"
+    },
+    {
+      "id": 29,
+      "quote": "Never love anybody that doesn't love you back.",
+      "author": "Alice Walker"
+    },
+    {
+      "id": 30,
+      "quote": "Love does not dominate; it cultivates.",
+      "author": "Johann Wolfgang von Goethe"
+    },
+    {
+      "id": 31,
+      "quote": "You have bewitched me, body and soul, and I love, I love, I love you.",
+      "author": "Mr. Darcy (Pride and Prejudice)"
+    },
+    {
+      "id": 32,
+      "quote": "In order to be happy, you must *be* happy *with* yourself first.",
+      "author": "Unknown"
+    },
+    {
+      "id": 33,
+      "quote": "We can only learn to love by loving.",
+      "author": "Iris Murdoch"
+    },
+    {
+      "id": 34,
+      "quote": "To get the full value of joy you must have someone to divide it with.",
+      "author": "Mark Twain"
+    },
+    {
+      "id": 35,
+      "quote": "Love looks not with the eyes, but with the mind, and therefore is winged Cupid painted blind.",
+      "author": "William Shakespeare"
+    },
+    {
+      "id": 36,
+      "quote": "Tell me whom you love and I will tell you who you are.",
+      "author": "Haim Ginott"
+    },
+    {
+      "id": 37,
+      "quote": "Life is the flower for which love is the honey.",
+      "author": "Victor Hugo"
+    },
+    {
+      "id": 38,
+      "quote": "When love is not madness it is not love.",
+      "author": "Pedro Calderón de la Barca"
+    },
+    {
+      "id": 39,
+      "quote": "One word frees us of all the weight and pain of life: That word is love.",
+      "author": "Sophocles"
+    },
+    {
+      "id": 40,
+      "quote": "Love is friendship set to music.",
+      "author": "Joseph Campbell"
+    },
+    {
+      "id": 41,
+      "quote": "The giving of love is an education in itself.",
+      "author": "Eleanor Roosevelt"
+    },
+    {
+      "id": 42,
+      "quote": "Where we love is home, home that our feet may leave, but not our hearts.",
+      "author": "Oliver Wendell Holmes Sr."
+    },
+    {
+      "id": 43,
+      "quote": "For it was not into my ear you whispered, but into my heart. It was not my lips you kissed, but my soul.",
+      "author": "Judy Garland"
+    },
+    {
+      "id": 44,
+      "quote": "Love is an irresistible desire to be irresistibly desired.",
+      "author": "Robert Frost"
+    },
+    {
+      "id": 45,
+      "quote": "The only thing we never get enough of is love; and the only thing we never give enough of is love.",
+      "author": "Henry Miller"
+    },
+    {
+      "id": 46,
+      "quote": "The minute I heard my first love story, I started looking for you, not knowing how blind that was.",
+      "author": "Rumi"
+    },
+    {
+      "id": 47,
+      "quote": "At the touch of a love, everyone becomes a poet.",
+      "author": "Plato"
+    },
+    {
+      "id": 48,
+      "quote": "Age does not protect you from love, but love to some extent protects you from age.",
+      "author": "Jeanne Moreau"
+    },
+    {
+      "id": 49,
+      "quote": "If music be the food of love, play on.",
+      "author": "William Shakespeare"
+    },
+    {
+      "id": 50,
+      "quote": "Love is just a word until someone comes along and gives it meaning.",
+      "author": "Paulo Coelho"
+    },
+    {
+      "id": 51,
+      "quote": "How many times do I have to keep choosing you before you believe I’m not going anywhere?",
+      "author": "Unknown"
+    },
+    {
+      "id": 52,
+      "quote": "We loved with a love that was more than love.",
+      "author": "Edgar Allan Poe"
+    },
+    {
+      "id": 53,
+      "quote": "When you realize you want to spend the rest of your life with somebody, you want the rest of your life to start as soon as possible.",
+      "author": "Billy Crystal (When Harry Met Sally)"
+    },
+    {
+      "id": 54,
+      "quote": "Love is composed of a single soul inhabiting two bodies.",
+      "author": "Aristotle"
+    },
+    {
+      "id": 55,
+      "quote": "If you are lucky enough to find a weirdo, never let them go.",
+      "author": "Matthew Gray Gubler"
+    },
+    {
+      "id": 56,
+      "quote": "A flower cannot blossom without sunshine, and man cannot live without love.",
+      "author": "Max Muller"
+    },
+    {
+      "id": 57,
+      "quote": "You are my heart, my life, my one and only thought.",
+      "author": "Arthur Conan Doyle"
+    },
+    {
+      "id": 58,
+      "quote": "There is no remedy for love but to love more.",
+      "author": "Henry David Thoreau"
+    },
+    {
+      "id": 59,
+      "quote": "Sometimes the heart sees what is invisible to the eye.",
+      "author": "H. Jackson Brown Jr."
+    },
+    {
+      "id": 60,
+      "quote": "Love is never wrong and so it should never be judged.",
+      "author": "Roald Dahl"
+    },
+    {
+      "id": 61,
+      "quote": "The greatest thing in all the world is to know how to belong to oneself.",
+      "author": "Michel de Montaigne"
+    },
+    {
+      "id": 62,
+      "quote": "Love is the master key that opens the gates of happiness.",
+      "author": "Oliver Wendell Holmes Sr."
+    },
+    {
+      "id": 63,
+      "quote": "Love is total dedication to a single person.",
+      "author": "Unknown"
+    },
+    {
+      "id": 64,
+      "quote": "What we have once enjoyed we can never lose. All that we love deeply becomes a part of us.",
+      "author": "Helen Keller"
+    },
+    {
+      "id": 65,
+      "quote": "Nobody has ever measured, not even poets, how much the heart can hold.",
+      "author": "Zelda Fitzgerald"
+    },
+    {
+      "id": 66,
+      "quote": "I have loved you all my life; it has just taken me this long to find you.",
+      "author": "Unknown"
+    },
+    {
+      "id": 67,
+      "quote": "The art of love is largely the art of persistence.",
+      "author": "Albert Ellis"
+    },
+    {
+      "id": 68,
+      "quote": "You can’t put a price tag on love, but you can on all its accessories.",
+      "author": "Melanie Clark"
+    },
+    {
+      "id": 69,
+      "quote": "If you remember me, then I don't care if everyone else forgets.",
+      "author": "Haruki Murakami"
+    },
+    {
+      "id": 70,
+      "quote": "Love is like the wind, you can't see it but you can feel it.",
+      "author": "Nicholas Sparks"
+    },
+    {
+      "id": 71,
+      "quote": "The only true gift is a portion of yourself.",
+      "author": "Ralph Waldo Emerson"
+    },
+    {
+      "id": 72,
+      "quote": "Once in a lifetime you meet someone who changes everything.",
+      "author": "Unknown"
+    },
+    {
+      "id": 73,
+      "quote": "We loved with a love that was more than love.",
+      "author": "Edgar Allan Poe"
+    },
+    {
+      "id": 74,
+      "quote": "Every moment spent with you is a moment I treasure.",
+      "author": "Unknown"
+    },
+    {
+      "id": 75,
+      "quote": "True love is inexhaustible; the more you give, the more you have.",
+      "author": "Antoine de Saint-Exupéry"
+    },
+    {
+      "id": 76,
+      "quote": "The simple lack of her is more to me than others' presence.",
+      "author": "Edward Thomas"
+    },
+    {
+      "id": 77,
+      "quote": "The greatest pleasure in life is doing what people say you cannot do.",
+      "author": "Walter Bagehot"
+    },
+    {
+      "id": 78,
+      "quote": "Gravitation is not responsible for people falling in love.",
+      "author": "Albert Einstein"
+    },
+    {
+      "id": 79,
+      "quote": "If you wish to be loved, show more of your faults than your virtues.",
+      "author": "Edward G. Bulwer-Lytton"
+    },
+    {
+      "id": 80,
+      "quote": "How awful it is to be a person who is nobody’s favorite.",
+      "author": "Unknown"
+    },
+    {
+      "id": 81,
+      "quote": "To love is to burn, to be on fire.",
+      "author": "Jane Austen"
+    },
+    {
+      "id": 82,
+      "quote": "Keep love in your heart. A life without it is like a sunless garden when the flowers are dead.",
+      "author": "Oscar Wilde"
+    },
+    {
+      "id": 83,
+      "quote": "Love is a battle, love is a war; love is a growing up.",
+      "author": "James Baldwin"
+    },
+    {
+      "id": 84,
+      "quote": "The most important thing in the world is family and love.",
+      "author": "John Wooden"
+    },
+    {
+      "id": 85,
+      "quote": "I have not slept for fear I should be dreaming, and dreaming I should lose you.",
+      "author": "J.K. Rowling"
+    },
+    {
+      "id": 86,
+      "quote": "To love and be loved is to feel the sun from both sides.",
+      "author": "David Viscott"
+    },
+    {
+      "id": 87,
+      "quote": "In dreams and in love there are no impossibilities.",
+      "author": "János Arnay"
+    },
+    {
+      "id": 88,
+      "quote": "My sun sets to rise again.",
+      "author": "Robert Browning"
+    },
+    {
+      "id": 89,
+      "quote": "The heart has its reasons of which reason knows nothing.",
+      "author": "Blaise Pascal"
+    },
+    {
+      "id": 90,
+      "quote": "You are the finest, loveliest, tenderest, and most beautiful person I have ever known—and even that is an understatement.",
+      "author": "F. Scott Fitzgerald"
+    },
+    {
+      "id": 91,
+      "quote": "We're all a little weird. And life is a little weird. And when we find someone whose weirdness is compatible with ours, we join up with them and fall into mutually satisfying weirdness—and call it love.",
+      "author": "Robert Fulghum"
+    },
+    {
+      "id": 92,
+      "quote": "If you find me not within you, you will never find me.",
+      "author": "Rumi"
+    },
+    {
+      "id": 93,
+      "quote": "It is better to have loved and lost than never to have loved at all.",
+      "author": "Alfred Lord Tennyson"
+    },
+    {
+      "id": 94,
+      "quote": "Love is just a word until someone comes along and gives it meaning.",
+      "author": "Unknown"
+    },
+    {
+      "id": 95,
+      "quote": "A loving heart is the truest wisdom.",
+      "author": "Charles Dickens"
+    },
+    {
+      "id": 96,
+      "quote": "The course of true love never did run smooth.",
+      "author": "William Shakespeare"
+    },
+    {
+      "id": 97,
+      "quote": "Love is a smoke made with the fume of sighs.",
+      "author": "William Shakespeare"
+    },
+    {
+      "id": 98,
+      "quote": "She is a mermaid, but approach her with caution. Her waves can drown you.",
+      "author": "Unknown"
+    },
+    {
+      "id": 99,
+      "quote": "Love is absolute loyalty. People fade, looks fade, but loyalty never fades.",
+      "author": "Unknown"
+    },
+    {
+      "id": 100,
+      "quote": "I saw that you were perfect, and I loved you. Then I saw that you were not perfect and I loved you even more.",
+      "author": "Angelita Lim"
+    },
+    {
+      "id": 101,
+      "quote": "You don't love someone because they're perfect, you love them in spite of the fact that they're not.",
+      "author": "Jodi Picoult"
+    },
+    {
+      "id": 102,
+      "quote": "What is done in love is done well.",
+      "author": "Vincent van Gogh"
+    },
+    {
+      "id": 103,
+      "quote": "We love the things we love for what they are.",
+      "author": "Robert Frost"
+    },
+    {
+      "id": 104,
+      "quote": "Love is an endless act of forgiveness. Forgiveness is the pillar of love.",
+      "author": "Unknown"
+    },
+    {
+      "id": 105,
+      "quote": "There is no more lovely, friendly, and charming relationship, communion or company than a good marriage.",
+      "author": "Martin Luther"
+    }
+  ]
+}

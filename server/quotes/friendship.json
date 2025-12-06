@@ -1,0 +1,504 @@
+{
+  "friendship_quotes": [
+    {
+      "id": 1,
+      "quote": "A friend is one that knows you as you are, understands where you have been, accepts what you have become, and still, gently allows you to grow.",
+      "author": "William Shakespeare (Attributed)"
+    },
+    {
+      "id": 2,
+      "quote": "A true friend is someone who thinks that you are a good egg even though he knows that you are slightly cracked.",
+      "author": "Bernard Meltzer"
+    },
+    {
+      "id": 3,
+      "quote": "Friendship is the hardest thing in the world to explain. It's not something you learn in school. But if you haven't learned the meaning of friendship, you really haven't learned anything.",
+      "author": "Muhammad Ali"
+    },
+    {
+      "id": 4,
+      "quote": "I get by with a little help from my friends.",
+      "author": "The Beatles"
+    },
+    {
+      "id": 5,
+      "quote": "A single rose can be my garden... a single friend, my world.",
+      "author": "Leo Buscaglia"
+    },
+    {
+      "id": 6,
+      "quote": "The best mirror is an old friend.",
+      "author": "George Herbert"
+    },
+    {
+      "id": 7,
+      "quote": "Don't walk behind me; I may not lead. Don't walk in front of me; I may not follow. Just walk beside me and be my friend.",
+      "author": "Albert Camus"
+    },
+    {
+      "id": 8,
+      "quote": "Friends show their love in times of trouble, not just in times of happiness.",
+      "author": "Euripides"
+    },
+    {
+      "id": 9,
+      "quote": "Friendship is born at that moment when one person says to another: 'What! You too? I thought that no one but myself...'",
+      "author": "C.S. Lewis"
+    },
+    {
+      "id": 10,
+      "quote": "There is nothing on this earth to be prized more than true friendship.",
+      "author": "Thomas Aquinas"
+    },
+    {
+      "id": 11,
+      "quote": "Friendship is unnecessary, like philosophy, like art.... It has no survival value; rather it is one of those things that give value to survival.",
+      "author": "C.S. Lewis"
+    },
+    {
+      "id": 12,
+      "quote": "A true friend is the greatest of all blessings.",
+      "author": "François de La Rochefoucauld"
+    },
+    {
+      "id": 13,
+      "quote": "Life is partly what we make it, and partly what it is made by the friends we choose.",
+      "author": "Tennessee Williams"
+    },
+    {
+      "id": 14,
+      "quote": "In the sweetness of friendship let there be laughter, and sharing of pleasures. For in the dew of little things the heart finds its morning and is refreshed.",
+      "author": "Kahlil Gibran"
+    },
+    {
+      "id": 15,
+      "quote": "Friends are the family we choose.",
+      "author": "Jess C. Scott"
+    },
+    {
+      "id": 16,
+      "quote": "Flatter me, and I may not believe you. Criticize me, and I may not like you. Ignore me, and I may not forgive you. Encourage me, and I will not forget you. Love me and I may be forced to love you.",
+      "author": "William Arthur Ward (Often applied to friendship)"
+    },
+    {
+      "id": 17,
+      "quote": "Friendship is a sheltering tree.",
+      "author": "Samuel Taylor Coleridge"
+    },
+    {
+      "id": 18,
+      "quote": "How beautiful it is to find someone who asks for nothing but your company.",
+      "author": "Brigitte Nicole"
+    },
+    {
+      "id": 19,
+      "quote": "A sweet friendship refreshes the soul.",
+      "author": "Proverbs 27:9"
+    },
+    {
+      "id": 20,
+      "quote": "Rare as is true love, true friendship is rarer.",
+      "author": "Jean de La Fontaine"
+    },
+    {
+      "id": 21,
+      "quote": "My friends are my estate.",
+      "author": "Emily Dickinson"
+    },
+    {
+      "id": 22,
+      "quote": "Depth of friendship does not depend on length of acquaintance.",
+      "author": "Rabindranath Tagore"
+    },
+    {
+      "id": 23,
+      "quote": "Friendship improves happiness, and abates misery, by doubling our joys, and dividing our grief.",
+      "author": "Joseph Addison"
+    },
+    {
+      "id": 24,
+      "quote": "The only way to have a friend is to be one.",
+      "author": "Ralph Waldo Emerson"
+    },
+    {
+      "id": 25,
+      "quote": "Friendship consists in forgetting what one gives and remembering what one receives.",
+      "author": "Alexandre Dumas"
+    },
+    {
+      "id": 26,
+      "quote": "We'll be friends until forever, just you wait and see.",
+      "author": "A.A. Milne (Winnie-the-Pooh)"
+    },
+    {
+      "id": 27,
+      "quote": "Best friends are the siblings God never gave us.",
+      "author": "Mencius"
+    },
+    {
+      "id": 28,
+      "quote": "Silence makes the real conversations between friends. Not the saying, but the never needing to say is what counts.",
+      "author": "Margaret Lee Runbeck"
+    },
+    {
+      "id": 29,
+      "quote": "A good friend is like a four-leaf clover; hard to find and lucky to have.",
+      "author": "Irish Proverb"
+    },
+    {
+      "id": 30,
+      "quote": "Friends are people who know all about you and still love you.",
+      "author": "Elbert Hubbard"
+    },
+    {
+      "id": 31,
+      "quote": "Loyalty means nothing unless it has at its heart the absolute principle of self-sacrifice.",
+      "author": "Woodrow Wilson (Applied strongly to friendship)"
+    },
+    {
+      "id": 32,
+      "quote": "True friendship comes when the silence between two people is comfortable.",
+      "author": "David Tyson Gentry"
+    },
+    {
+      "id": 33,
+      "quote": "The greatest gift of life is friendship, and I have received it.",
+      "author": "Hubert H. Humphrey"
+    },
+    {
+      "id": 34,
+      "quote": "Friendship is the only cement that will ever hold the world together.",
+      "author": "Woodrow Wilson"
+    },
+    {
+      "id": 35,
+      "quote": "Growing apart doesn't change the fact that for a long time we grew side by side; our roots will always be tangled.",
+      "author": "Ally Condie"
+    },
+    {
+      "id": 36,
+      "quote": "True friendship ought never to conceal what it thinks.",
+      "author": "St. Jerome"
+    },
+    {
+      "id": 37,
+      "quote": "Never contract friendship with a man that is not better than thyself.",
+      "author": "Confucius"
+    },
+    {
+      "id": 38,
+      "quote": "Friends are medicine for a wounded heart, and vitamins for a hopeful soul.",
+      "author": "Unknown"
+    },
+    {
+      "id": 39,
+      "quote": "The capacity for friendship is God's way of apologizing for our families.",
+      "author": "Jay McInerney"
+    },
+    {
+      "id": 40,
+      "quote": "Only a true friend would be that truly honest.",
+      "author": "Shrek (from the movie)"
+    },
+    {
+      "id": 41,
+      "quote": "It is not a lack of love, but a lack of friendship that makes unhappy marriages.",
+      "author": "Friedrich Nietzsche"
+    },
+    {
+      "id": 42,
+      "quote": "A friend is what the heart needs all the time.",
+      "author": "Henry Van Dyke"
+    },
+    {
+      "id": 43,
+      "quote": "Friends are those rare people who ask how we are and then wait to hear the answer.",
+      "author": "Ed Cunningham"
+    },
+    {
+      "id": 44,
+      "quote": "Laughter is not at all a bad beginning for a friendship, and it is far the best ending for one.",
+      "author": "Oscar Wilde"
+    },
+    {
+      "id": 45,
+      "quote": "Many people will walk in and out of your life, but only true friends will leave footprints in your heart.",
+      "author": "Eleanor Roosevelt"
+    },
+    {
+      "id": 46,
+      "quote": "If you go looking for a friend, you’re going to find they’re very scarce. If you go out to be a friend, you’ll find them everywhere.",
+      "author": "Zig Ziglar"
+    },
+    {
+      "id": 47,
+      "quote": "Friendship is accepting a person for who they are.",
+      "author": "Unknown"
+    },
+    {
+      "id": 48,
+      "quote": "A friend to all is a friend to none.",
+      "author": "Aristotle"
+    },
+    {
+      "id": 49,
+      "quote": "Friends are like stars. You don't always see them, but you know they're always there.",
+      "author": "Unknown"
+    },
+    {
+      "id": 50,
+      "quote": "We need people in our lives with whom we can be as open as possible.",
+      "author": "Oprah Winfrey"
+    },
+    {
+      "id": 51,
+      "quote": "Never explain—your friends don’t need it and your enemies won’t believe you anyway.",
+      "author": "Elbert Hubbard"
+    },
+    {
+      "id": 52,
+      "quote": "The imaginary friends I had as a kid still talk to me, but now they are telling me to take my medication.",
+      "author": "Unknown (Humorous)"
+    },
+    {
+      "id": 53,
+      "quote": "Wishing to be friends is quick work, but friendship is a slowly ripening fruit.",
+      "author": "Aristotle"
+    },
+    {
+      "id": 54,
+      "quote": "Friends are people who borrow your books and set wet glasses on them.",
+      "author": "Edwin Arlington Robinson (Humorous)"
+    },
+    {
+      "id": 55,
+      "quote": "Every friendship is a journey of self-discovery.",
+      "author": "Unknown"
+    },
+    {
+      "id": 56,
+      "quote": "A strong friendship doesn't need daily conversation or being together. As long as the relationship lives in the heart, true friends never part.",
+      "author": "Unknown"
+    },
+    {
+      "id": 57,
+      "quote": "What is a friend? A single soul dwelling in two bodies.",
+      "author": "Aristotle"
+    },
+    {
+      "id": 58,
+      "quote": "It is not so much our friends' help that helps us as the confident knowledge that they will help us.",
+      "author": "Epicurus"
+    },
+    {
+      "id": 59,
+      "quote": "A good friend will always bail you out of jail, but a best friend will be sitting next to you saying, 'That was awesome!'",
+      "author": "Unknown (Humorous)"
+    },
+    {
+      "id": 60,
+      "quote": "Friendship is the only house with a universal door.",
+      "author": "Unknown"
+    },
+    {
+      "id": 61,
+      "quote": "Love is blind; friendship closes its eyes.",
+      "author": "Friedrich Nietzsche"
+    },
+    {
+      "id": 62,
+      "quote": "The greatest compliment that was ever paid me was when someone asked me what I thought, and attended to my answer.",
+      "author": "Henry David Thoreau"
+    },
+    {
+      "id": 63,
+      "quote": "Life was meant for good friends and great adventures.",
+      "author": "Unknown"
+    },
+    {
+      "id": 64,
+      "quote": "Friends are God's way of taking care of us.",
+      "author": "Unknown"
+    },
+    {
+      "id": 65,
+      "quote": "It's the friends you can call up at 4 a.m. that matter.",
+      "author": "Marlene Dietrich"
+    },
+    {
+      "id": 66,
+      "quote": "The best kind of friend is the one you could sit on a porch swing with, never say a word, and then walk away feeling like it was the best conversation you've ever had.",
+      "author": "Unknown"
+    },
+    {
+      "id": 67,
+      "quote": "Only your real friends will tell you when your face is dirty.",
+      "author": "Sicilian Proverb"
+    },
+    {
+      "id": 68,
+      "quote": "A friend is someone who gives you total freedom to be yourself.",
+      "author": "Jim Morrison"
+    },
+    {
+      "id": 69,
+      "quote": "Never tell your friends, 'I told you so'—even when you did.",
+      "author": "Erma Bombeck"
+    },
+    {
+      "id": 70,
+      "quote": "If we would build on a sure foundation in friendship, we must love our friends for their sakes rather than for our own.",
+      "author": "Charlotte Brontë"
+    },
+    {
+      "id": 71,
+      "quote": "How many slams in an old screen door? Depends how loud you shut it. How many slices in a bread? Depends how thin you cut it. How much good inside a day? Depends how good you make 'em. How much love inside a friend? Depends how much you take 'em.",
+      "author": "Shel Silverstein"
+    },
+    {
+      "id": 72,
+      "quote": "Since there is nothing so well worth having as friends, never lose a chance to make them.",
+      "author": "Francesco Guicciardini"
+    },
+    {
+      "id": 73,
+      "quote": "Friendship marks a life even more deeply than love. Love risks degenerating into obsession, friendship is never anything but sharing.",
+      "author": "Elie Wiesel"
+    },
+    {
+      "id": 74,
+      "quote": "Sometimes being a friend means mastering the art of timing. There is a time for silence. A time to let go and allow people to hurl themselves into their own destiny. And a time to pick up the pieces when it's all over.",
+      "author": "Octavia E. Butler"
+    },
+    {
+      "id": 75,
+      "quote": "Every soul needs an echo.",
+      "author": "Unknown"
+    },
+    {
+      "id": 76,
+      "quote": "Two are better than one, because they have a good return for their labor.",
+      "author": "Ecclesiastes 4:9"
+    },
+    {
+      "id": 77,
+      "quote": "Without friends no one would choose to live, though he had all other goods.",
+      "author": "Aristotle"
+    },
+    {
+      "id": 78,
+      "quote": "I don't need a friend who changes when I change and who nods when I nod; my shadow does that much better.",
+      "author": "Plutarch"
+    },
+    {
+      "id": 79,
+      "quote": "Be slow to fall into friendship; but when thou art in, continue firm and constant.",
+      "author": "Socrates"
+    },
+    {
+      "id": 80,
+      "quote": "The best time to make friends is before you need them.",
+      "author": "Ethel Barrymore"
+    },
+    {
+      "id": 81,
+      "quote": "A faithful friend is a strong defense; And he that hath found such an one hath found a treasure.",
+      "author": "Ecclesiasticus 6:14"
+    },
+    {
+      "id": 82,
+      "quote": "If you live to be a hundred, I want to live to be a hundred minus one day so I never have to live without you.",
+      "author": "A.A. Milne (Winnie-the-Pooh)"
+    },
+    {
+      "id": 83,
+      "quote": "True friendship is like sound health; the value of it is seldom known until it is lost.",
+      "author": "Charles Caleb Colton"
+    },
+    {
+      "id": 84,
+      "quote": "The friend who can be silent with us in a moment of despair or confusion, who can stay with us in an hour of grief and bereavement, who can tolerate not knowing... is a friend who cares.",
+      "author": "Henri Nouwen"
+    },
+    {
+      "id": 85,
+      "quote": "Friends are people who are still smiling when you drop a glass of milk at their party.",
+      "author": "Unknown"
+    },
+    {
+      "id": 86,
+      "quote": "We will be friends even when we're old and senile... then we can be new friends!",
+      "author": "Unknown (Humorous)"
+    },
+    {
+      "id": 87,
+      "quote": "What a thing friendship is, world without end.",
+      "author": "Robert Browning"
+    },
+    {
+      "id": 88,
+      "quote": "The bond of love that we forge with our friends is as real as any blood relation.",
+      "author": "Unknown"
+    },
+    {
+      "id": 89,
+      "quote": "Friends buy you food. Best friends eat your food.",
+      "author": "Unknown (Humorous)"
+    },
+    {
+      "id": 90,
+      "quote": "The essence of true friendship is to make entirely your own, the joys and sorrows of others.",
+      "author": "Unknown"
+    },
+    {
+      "id": 91,
+      "quote": "Friendship is accepting a person for who they are, flaws and all.",
+      "author": "Unknown"
+    },
+    {
+      "id": 92,
+      "quote": "When we honestly ask ourselves which person in our lives means the most to us, we often find that it is those who, instead of giving advice, solutions, or cures, have chosen rather to share our pain and touch our wounds with a gentle and tender hand.",
+      "author": "Henri Nouwen"
+    },
+    {
+      "id": 93,
+      "quote": "Lots of people want to ride with you in the limo, but what you want is someone who will take the bus with you when the limo breaks down.",
+      "author": "Oprah Winfrey"
+    },
+    {
+      "id": 94,
+      "quote": "Keep your friends close, but your enemies closer.",
+      "author": "Sun Tzu (Often used humorously in personal context)"
+    },
+    {
+      "id": 95,
+      "quote": "If you have one true friend, you have more than your share.",
+      "author": "Thomas Fuller"
+    },
+    {
+      "id": 96,
+      "quote": "The language of friendship is not words but meanings.",
+      "author": "Henry David Thoreau"
+    },
+    {
+      "id": 97,
+      "quote": "Only great hearts can suffer great sorrow. The rest of us just whine.",
+      "author": "Unknown (Often shared between close friends)"
+    },
+    {
+      "id": 98,
+      "quote": "Friends are relatives you make for yourself.",
+      "author": "Eustache Deschamps"
+    },
+    {
+      "id": 99,
+      "quote": "Of all the things that wisdom provides to make life entirely happy, much the greatest is the possession of friendship.",
+      "author": "Epicurus"
+    },
+    {
+      "id": 100,
+      "quote": "I am grateful for all the friends who stood by me when I didn't deserve it.",
+      "author": "Unknown"
+    }
+  ]
+}

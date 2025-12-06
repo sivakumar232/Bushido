@@ -1,0 +1,544 @@
+{
+  "motivational_quotes": [
+    {
+      "id": 1,
+      "quote": "The future belongs to those who believe in the beauty of their dreams.",
+      "author": "Eleanor Roosevelt"
+    },
+    {
+      "id": 2,
+      "quote": "Strive not to be a success, but rather to be of value.",
+      "author": "Albert Einstein"
+    },
+    {
+      "id": 3,
+      "quote": "The only way to do great work is to love what you do.",
+      "author": "Steve Jobs"
+    },
+    {
+      "id": 4,
+      "quote": "If you are not willing to risk the usual, you will have to settle for the ordinary.",
+      "author": "Jim Rohn"
+    },
+    {
+      "id": 5,
+      "quote": "The mind is everything. What you think you become.",
+      "author": "Buddha"
+    },
+    {
+      "id": 6,
+      "quote": "Don't count the days, make the days count.",
+      "author": "Muhammad Ali"
+    },
+    {
+      "id": 7,
+      "quote": "The best time to plant a tree was 20 years ago. The second best time is now.",
+      "author": "Chinese Proverb"
+    },
+    {
+      "id": 8,
+      "quote": "Whether you think you can or you think you can't, you're right.",
+      "author": "Henry Ford"
+    },
+    {
+      "id": 9,
+      "quote": "I have not failed. I've just found 10,000 ways that won't work.",
+      "author": "Thomas A. Edison"
+    },
+    {
+      "id": 10,
+      "quote": "You miss 100% of the shots you don't take.",
+      "author": "Wayne Gretzky"
+    },
+    {
+      "id": 11,
+      "quote": "The biggest risk is not taking any risk. In a world that's changing really quickly, the only strategy that is guaranteed to fail is not taking risks.",
+      "author": "Mark Zuckerberg"
+    },
+    {
+      "id": 12,
+      "quote": "The only person you are destined to become is the person you decide to be.",
+      "author": "Ralph Waldo Emerson"
+    },
+    {
+      "id": 13,
+      "quote": "It is our choices, Harry, that show what we truly are, far more than our abilities.",
+      "author": "J.K. Rowling"
+    },
+    {
+      "id": 14,
+      "quote": "Perfection is not attainable, but if we chase perfection we can catch excellence.",
+      "author": "Vince Lombardi"
+    },
+    {
+      "id": 15,
+      "quote": "It does not matter how slowly you go as long as you do not stop.",
+      "author": "Confucius"
+    },
+    {
+      "id": 16,
+      "quote": "Our greatest weakness lies in giving up. The most certain way to succeed is always to try just one more time.",
+      "author": "Thomas A. Edison"
+    },
+    {
+      "id": 17,
+      "quote": "You must be the change you wish to see in the world.",
+      "author": "Mahatma Gandhi"
+    },
+    {
+      "id": 18,
+      "quote": "If you are going through hell, keep going.",
+      "author": "Winston Churchill"
+    },
+    {
+      "id": 19,
+      "quote": "Do the best you can until you know better. Then when you know better, do better.",
+      "author": "Maya Angelou"
+    },
+    {
+      "id": 20,
+      "quote": "Darkness cannot drive out darkness: only light can do that. Hate cannot drive out hate: only love can do that.",
+      "author": "Martin Luther King Jr."
+    },
+    {
+      "id": 21,
+      "quote": "Everything you can imagine is real.",
+      "author": "Pablo Picasso"
+    },
+    {
+      "id": 22,
+      "quote": "A single act of kindness throws out roots in all directions, and the roots spring up and make new trees.",
+      "author": "Amelia Earhart"
+    },
+    {
+      "id": 23,
+      "quote": "I am not a product of my circumstances. I am a product of my decisions.",
+      "author": "Stephen Covey"
+    },
+    {
+      "id": 24,
+      "quote": "The purpose of our lives is to be happy.",
+      "author": "Dalai Lama"
+    },
+    {
+      "id": 25,
+      "quote": "Believe you can and you're halfway there.",
+      "author": "Theodore Roosevelt"
+    },
+    {
+      "id": 26,
+      "quote": "Develop success from failures. Discouragement and failure are two of the surest stepping stones to success.",
+      "author": "Dale Carnegie"
+    },
+    {
+      "id": 27,
+      "quote": "Live as if you were to die tomorrow. Learn as if you were to live forever.",
+      "author": "Mahatma Gandhi"
+    },
+    {
+      "id": 28,
+      "quote": "Change your thoughts and you change your world.",
+      "author": "Norman Vincent Peale"
+    },
+    {
+      "id": 29,
+      "quote": "Hardships often prepare ordinary people for an extraordinary destiny.",
+      "author": "C.S. Lewis"
+    },
+    {
+      "id": 30,
+      "quote": "Your life does not get better by chance, it gets better by change.",
+      "author": "Jim Rohn"
+    },
+    {
+      "id": 31,
+      "quote": "Success is not final; failure is not fatal: It is the courage to continue that counts.",
+      "author": "Winston Churchill"
+    },
+    {
+      "id": 32,
+      "quote": "The secret of getting ahead is getting started.",
+      "author": "Mark Twain"
+    },
+    {
+      "id": 33,
+      "quote": "Life is what happens when you're busy making other plans.",
+      "author": "John Lennon"
+    },
+    {
+      "id": 34,
+      "quote": "When you have a dream, you've got to grab it and never let go.",
+      "author": "Carol Burnett"
+    },
+    {
+      "id": 35,
+      "quote": "Nothing is impossible, the word itself says 'I'm possible'!",
+      "author": "Audrey Hepburn"
+    },
+    {
+      "id": 36,
+      "quote": "If there is no struggle, there is no progress.",
+      "author": "Frederick Douglass"
+    },
+    {
+      "id": 37,
+      "quote": "What we achieve inwardly will change outer reality.",
+      "author": "Plutarch"
+    },
+    {
+      "id": 38,
+      "quote": "The journey of a thousand miles begins with a single step.",
+      "author": "Lao Tzu"
+    },
+    {
+      "id": 39,
+      "quote": "Do not wait to strike till the iron is hot; but make the iron hot by striking.",
+      "author": "William Butler Yeats"
+    },
+    {
+      "id": 40,
+      "quote": "I am a great believer in luck, and I find the harder I work the more I have of it.",
+      "author": "Thomas Jefferson"
+    },
+    {
+      "id": 41,
+      "quote": "Go confidently in the direction of your dreams. Live the life you have imagined.",
+      "author": "Henry David Thoreau"
+    },
+    {
+      "id": 42,
+      "quote": "Try not to become a man of success, but rather try to become a man of value.",
+      "author": "Albert Einstein"
+    },
+    {
+      "id": 43,
+      "quote": "Action is the foundational key to all success.",
+      "author": "Pablo Picasso"
+    },
+    {
+      "id": 44,
+      "quote": "The critical ingredient is getting off your butt and doing something. It's as simple as that.",
+      "author": "Nolan Bushnell"
+    },
+    {
+      "id": 45,
+      "quote": "You can never cross the ocean until you have the courage to lose sight of the shore.",
+      "author": "Christopher Columbus"
+    },
+    {
+      "id": 46,
+      "quote": "In a gentle way, you can shake the world.",
+      "author": "Mahatma Gandhi"
+    },
+    {
+      "id": 47,
+      "quote": "The difference between a successful person and others is not a lack of strength, not a lack of knowledge, but rather a lack in will.",
+      "author": "Vince Lombardi"
+    },
+    {
+      "id": 48,
+      "quote": "I didn't get there by wishing for it or hoping for it, but by working for it.",
+      "author": "Estée Lauder"
+    },
+    {
+      "id": 49,
+      "quote": "Fall seven times, stand up eight.",
+      "author": "Japanese Proverb"
+    },
+    {
+      "id": 50,
+      "quote": "You have power over your mind—not outside events. Realize this, and you will find strength.",
+      "author": "Marcus Aurelius"
+    },
+    {
+      "id": 51,
+      "quote": "Our greatest glory is not in never falling, but in rising every time we fall.",
+      "author": "Confucius"
+    },
+    {
+      "id": 52,
+      "quote": "Courage is not the absence of fear, but the triumph over it.",
+      "author": "Nelson Mandela"
+    },
+    {
+      "id": 53,
+      "quote": "Keep your eyes on the stars, and your feet on the ground.",
+      "author": "Theodore Roosevelt"
+    },
+    {
+      "id": 54,
+      "quote": "If you don't design your own life plan, chances are you'll fall into someone else's plan. And guess what they have planned for you? Not much.",
+      "author": "Jim Rohn"
+    },
+    {
+      "id": 55,
+      "quote": "You can't use up creativity. The more you use, the more you have.",
+      "author": "Maya Angelou"
+    },
+    {
+      "id": 56,
+      "quote": "If you cannot do great things, do small things in a great way.",
+      "author": "Napoleon Hill"
+    },
+    {
+      "id": 57,
+      "quote": "What you do makes a difference, and you have to decide what kind of difference you want to make.",
+      "author": "Jane Goodall"
+    },
+    {
+      "id": 58,
+      "quote": "You are never too old to set another goal or to dream a new dream.",
+      "author": "C.S. Lewis"
+    },
+    {
+      "id": 59,
+      "quote": "The best revenge is massive success.",
+      "author": "Frank Sinatra"
+    },
+    {
+      "id": 60,
+      "quote": "The power of imagination makes us infinite.",
+      "author": "John Muir"
+    },
+    {
+      "id": 61,
+      "quote": "The pain you feel today will be the strength you feel tomorrow.",
+      "author": "Arnold Schwarzenegger"
+    },
+    {
+      "id": 62,
+      "quote": "We may encounter many defeats but we must not be defeated.",
+      "author": "Maya Angelou"
+    },
+    {
+      "id": 63,
+      "quote": "Today's accomplishments were yesterday's impossibilities.",
+      "author": "Robert H. Schuller"
+    },
+    {
+      "id": 64,
+      "quote": "It is not the mountain we conquer but ourselves.",
+      "author": "Sir Edmund Hillary"
+    },
+    {
+      "id": 65,
+      "quote": "Setting goals is the first step in turning the invisible into the visible.",
+      "author": "Tony Robbins"
+    },
+    {
+      "id": 66,
+      "quote": "Little minds are tamed and subdued by misfortune; but great minds rise above them.",
+      "author": "Washington Irving"
+    },
+    {
+      "id": 67,
+      "quote": "I can accept failure, everyone fails at something. But I can't accept not trying.",
+      "author": "Michael Jordan"
+    },
+    {
+      "id": 68,
+      "quote": "Start where you are. Use what you have. Do what you can.",
+      "author": "Arthur Ashe"
+    },
+    {
+      "id": 69,
+      "quote": "We must let go of the life we have planned, so as to accept the life that is waiting for us.",
+      "author": "Joseph Campbell"
+    },
+    {
+      "id": 70,
+      "quote": "Happiness is not something ready made. It comes from your own actions.",
+      "author": "Dalai Lama"
+    },
+    {
+      "id": 71,
+      "quote": "Only put off until tomorrow what you are willing to die having left undone.",
+      "author": "Pablo Picasso"
+    },
+    {
+      "id": 72,
+      "quote": "The man who moves a mountain begins by carrying away small stones.",
+      "author": "Confucius"
+    },
+    {
+      "id": 73,
+      "quote": "Eighty percent of success is showing up.",
+      "author": "Woody Allen"
+    },
+    {
+      "id": 74,
+      "quote": "The two most important days in your life are the day you are born and the day you find out why.",
+      "author": "Mark Twain"
+    },
+    {
+      "id": 75,
+      "quote": "The question isn't who is going to let me; it's who is going to stop me.",
+      "author": "Ayn Rand"
+    },
+    {
+      "id": 76,
+      "quote": "You'll never do a whole lot unless you're brave enough to try.",
+      "author": "Dolly Parton"
+    },
+    {
+      "id": 77,
+      "quote": "Keep your face always toward the sunshine—and shadows will fall behind you.",
+      "author": "Walt Whitman"
+    },
+    {
+      "id": 78,
+      "quote": "If you fell down yesterday, stand up today.",
+      "author": "H.G. Wells"
+    },
+    {
+      "id": 79,
+      "quote": "The only impossible journey is the one you never begin.",
+      "author": "Tony Robbins"
+    },
+    {
+      "id": 80,
+      "quote": "What lies behind us and what lies before us are tiny matters compared to what lies within us.",
+      "author": "Ralph Waldo Emerson"
+    },
+    {
+      "id": 81,
+      "quote": "It is during our darkest moments that we must focus to see the light.",
+      "author": "Aristotle"
+    },
+    {
+      "id": 82,
+      "quote": "Don't be pushed around by the fears in your mind. Be led by the dreams in your heart.",
+      "author": "Roy T. Bennett"
+    },
+    {
+      "id": 83,
+      "quote": "Tough times never last, but tough people do.",
+      "author": "Robert H. Schuller"
+    },
+    {
+      "id": 84,
+      "quote": "If you want to achieve greatness stop asking for permission.",
+      "author": "Anonymous"
+    },
+    {
+      "id": 85,
+      "quote": "Optimism is the faith that leads to achievement. Nothing can be done without hope and confidence.",
+      "author": "Helen Keller"
+    },
+    {
+      "id": 86,
+      "quote": "Dream big and dare to fail.",
+      "author": "Norman Vaughan"
+    },
+    {
+      "id": 87,
+      "quote": "The key to success is to focus our conscious mind on things we desire not things we fear.",
+      "author": "Brian Tracy"
+    },
+    {
+      "id": 88,
+      "quote": "Don’t watch the clock; do what it does. Keep going.",
+      "author": "Sam Levenson"
+    },
+    {
+      "id": 89,
+      "quote": "The best revenge is massive success.",
+      "author": "Frank Sinatra"
+    },
+    {
+      "id": 90,
+      "quote": "You can waste your lives drawing lines. Or you can live your life crossing them.",
+      "author": "Shonda Rhimes"
+    },
+    {
+      "id": 91,
+      "quote": "Logic will get you from A to B. Imagination will take you everywhere.",
+      "author": "Albert Einstein"
+    },
+    {
+      "id": 92,
+      "quote": "When we strive to become better than we are, everything around us becomes better too.",
+      "author": "Paulo Coelho"
+    },
+    {
+      "id": 93,
+      "quote": "It is not in the stars to hold our destiny but in ourselves.",
+      "author": "William Shakespeare"
+    },
+    {
+      "id": 94,
+      "quote": "Don't let yesterday take up too much of today.",
+      "author": "Will Rogers"
+    },
+    {
+      "id": 95,
+      "quote": "Victory is sweetest when you've known defeat.",
+      "author": "Malcolm S. Forbes"
+    },
+    {
+      "id": 96,
+      "quote": "The most difficult thing is the decision to act, the rest is merely tenacity.",
+      "author": "Amelia Earhart"
+    },
+    {
+      "id": 97,
+      "quote": "If you don't value your time, neither will others. Stop giving away your time and talents—start charging for it.",
+      "author": "Kim Garst"
+    },
+    {
+      "id": 98,
+      "quote": "Things do not happen. Things are made to happen.",
+      "author": "John F. Kennedy"
+    },
+    {
+      "id": 99,
+      "quote": "There is no passion to be found playing small—in settling for a life that is less than the one you are capable of living.",
+      "author": "Nelson Mandela"
+    },
+    {
+      "id": 100,
+      "quote": "Do not wait; the time will never be 'just right.'",
+      "author": "Napoleon Hill"
+    },
+    {
+      "id": 101,
+      "quote": "We can't become what we need to be by remaining what we are.",
+      "author": "Oprah Winfrey"
+    },
+    {
+      "id": 102,
+      "quote": "Be yourself; everyone else is already taken.",
+      "author": "Oscar Wilde"
+    },
+    {
+      "id": 103,
+      "quote": "The greatest discovery of all time is that a human can alter his future by merely altering his attitude.",
+      "author": "Oprah Winfrey"
+    },
+    {
+      "id": 104,
+      "quote": "Opportunity does not knock, it presents itself when you beat down the door.",
+      "author": "Kyle Chandler"
+    },
+    {
+      "id": 105,
+      "quote": "Your life is an occasion. Rise to it.",
+      "author": "Suzanne Weyn"
+    },
+    {
+      "id": 106,
+      "quote": "I learned that focus is the key. Not just in your work, but in your personal life.",
+      "author": "Arnold Schwarzenegger"
+    },
+    {
+      "id": 107,
+      "quote": "You must expect great things of yourself before you can do them.",
+      "author": "Michael Jordan"
+    },
+    {
+      "id": 108,
+      "quote": "If you want to lift yourself up, lift up someone else.",
+      "author": "Booker T. Washington"
+    }
+  ]
+}

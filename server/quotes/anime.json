@@ -1,0 +1,504 @@
+{
+  "anime_quotes": [
+    {
+      "id": 1,
+      "quote": "If you only take what you're given, you can never surpass anyone.",
+      "author": "All Might (My Hero Academia)"
+    },
+    {
+      "id": 2,
+      "quote": "The world isn't perfect. But it's there for us, doing the best it can. That's what makes it so damn beautiful.",
+      "author": "Roy Mustang (Fullmetal Alchemist)"
+    },
+    {
+      "id": 3,
+      "quote": "If you don't like your destiny, don't accept it. Instead, have the courage to change it the way you want it to be.",
+      "author": "Naruto Uzumaki (Naruto)"
+    },
+    {
+      "id": 4,
+      "quote": "If you die, I'll kill you.",
+      "author": "Levi Ackerman (Attack on Titan)"
+    },
+    {
+      "id": 5,
+      "quote": "The moment you think of giving up, think of the reason why you held on so long.",
+      "author": "Natsu Dragneel (Fairy Tail)"
+    },
+    {
+      "id": 6,
+      "quote": "Hard work is worthless for those who don't believe in themselves.",
+      "author": "Naruto Uzumaki (Naruto)"
+    },
+    {
+      "id": 7,
+      "quote": "Fear is not evil. It tells you what weakness is. And once you know your weakness, you can become stronger and kinder.",
+      "author": "Fairy Godmother (Fairy Tail)"
+    },
+    {
+      "id": 8,
+      "quote": "A lesson without pain is meaningless. For you cannot gain anything without sacrificing something else in return.",
+      "author": "Edward Elric (Fullmetal Alchemist)"
+    },
+    {
+      "id": 9,
+      "quote": "Don't underestimate me! I don't quit, and I never run!",
+      "author": "Goku (Dragon Ball Z)"
+    },
+    {
+      "id": 10,
+      "quote": "It is not the face that makes someone a monster, it is the choices they make with their lives.",
+      "author": "Naruto Uzumaki (Naruto)"
+    },
+    {
+      "id": 11,
+      "quote": "We are all like fireworks. We climb, we shine and then we fade, away. We sparkle and we are gone.",
+      "author": "Shiro (Bleach)"
+    },
+    {
+      "id": 12,
+      "quote": "To win, you don't have to beat everyone. You just have to beat the person who thinks they can beat you.",
+      "author": "Ken Kaneki (Tokyo Ghoul)"
+    },
+    {
+      "id": 13,
+      "quote": "People who can’t throw something important away, can never hope to change anything.",
+      "author": "Armin Arlert (Attack on Titan)"
+    },
+    {
+      "id": 14,
+      "quote": "If you don't take risks, you can't create a future.",
+      "author": "Monkey D. Luffy (One Piece)"
+    },
+    {
+      "id": 15,
+      "quote": "There are no shortcuts to becoming an idol. It's a journey filled with struggle and hard work.",
+      "author": "Kotori Minami (Love Live!)"
+    },
+    {
+      "id": 16,
+      "quote": "If you keep running away, you’ll never catch up to your dreams.",
+      "author": "Sora (No Game No Life)"
+    },
+    {
+      "id": 17,
+      "quote": "When people are protecting something truly precious to them, they truly can become... as strong as they need to be!",
+      "author": "Haku (Naruto)"
+    },
+    {
+      "id": 18,
+      "quote": "You can't always save everyone. That's why we have to make the choice of who to save.",
+      "author": "Kira Yamato (Gundam SEED)"
+    },
+    {
+      "id": 19,
+      "quote": "Caring about people and not wanting to hurt them is not a weakness.",
+      "author": "Gohan (Dragon Ball Z)"
+    },
+    {
+      "id": 20,
+      "quote": "The moment you think of giving up, remember why you held on for so long.",
+      "author": "Erza Scarlet (Fairy Tail)"
+    },
+    {
+      "id": 21,
+      "quote": "I don't know why I run, but I know I can't stop.",
+      "author": "Kakeru Kurahara (Run with the Wind)"
+    },
+    {
+      "id": 22,
+      "quote": "Sometimes it's necessary to do unnecessary things.",
+      "author": "Chitanda Eru (Hyouka)"
+    },
+    {
+      "id": 23,
+      "quote": "I am not going to run away. I never go back on my word! That's my ninja way!",
+      "author": "Naruto Uzumaki (Naruto)"
+    },
+    {
+      "id": 24,
+      "quote": "Knowledge is power. But knowledge can also be painful.",
+      "author": "Lelouch vi Britannia (Code Geass)"
+    },
+    {
+      "id": 25,
+      "quote": "If you don't fight, you can't win!",
+      "author": "Mikasa Ackerman (Attack on Titan)"
+    },
+    {
+      "id": 26,
+      "quote": "Don’t ever give up. If you give up, that’s when the game ends.",
+      "author": "Mitsuya Anzai (Slam Dunk)"
+    },
+    {
+      "id": 27,
+      "quote": "Life is like a pencil that will surely run out, but will leave the beautiful writing of life.",
+      "author": "Nami (One Piece)"
+    },
+    {
+      "id": 28,
+      "quote": "You may be able to defeat me, but you will never defeat my will!",
+      "author": "Vegeta (Dragon Ball Z)"
+    },
+    {
+      "id": 29,
+      "quote": "There’s no shame in falling down! True shame is to not stand up again!",
+      "author": "Shintaro Midorima (Kuroko's Basketball)"
+    },
+    {
+      "id": 30,
+      "quote": "The future is a blank page; the moment is a gift.",
+      "author": "Zen (Akagami no Shirayuki-hime)"
+    },
+    {
+      "id": 31,
+      "quote": "I refuse to let my fear control me.",
+      "author": "Eren Yeager (Attack on Titan)"
+    },
+    {
+      "id": 32,
+      "quote": "Just believe in yourself. If you don't, it’s all over.",
+      "author": "Subaru Natsuki (Re:Zero)"
+    },
+    {
+      "id": 33,
+      "quote": "Don't give up on yourself. It's an empty life if you've already accepted defeat.",
+      "author": "Izuku Midoriya (My Hero Academia)"
+    },
+    {
+      "id": 34,
+      "quote": "There are times when we need to do things the way we don't want to.",
+      "author": "Gintoki Sakata (Gintama)"
+    },
+    {
+      "id": 35,
+      "quote": "Do not pity yourself. If you do, life will be an endless nightmare.",
+      "author": "Shosuke Katagiri (Jujutsu Kaisen)"
+    },
+    {
+      "id": 36,
+      "quote": "Fear is simply the consequence of not having a purpose.",
+      "author": "Gaara (Naruto)"
+    },
+    {
+      "id": 37,
+      "quote": "If a goal is set, you should do everything in your power to achieve it.",
+      "author": "Saitama (One-Punch Man)"
+    },
+    {
+      "id": 38,
+      "quote": "Every single time, the only words that ever come out are 'I'll try my best.'",
+      "author": "Kyo Sohma (Fruits Basket)"
+    },
+    {
+      "id": 39,
+      "quote": "The strongest people are not those who always win, but those who never give up when they lose.",
+      "author": "Ichigo Kurosaki (Bleach)"
+    },
+    {
+      "id": 40,
+      "quote": "Push through the pain, and let the pain tell you when to quit.",
+      "author": "Vegeta (Dragon Ball Z)"
+    },
+    {
+      "id": 41,
+      "quote": "Man always thinks about the past before he acts, as if he is afraid of the future.",
+      "author": "Riza Hawkeye (Fullmetal Alchemist)"
+    },
+    {
+      "id": 42,
+      "quote": "The only difference between the saint and the sinner is that every saint has a past, and every sinner has a future.",
+      "author": "Ciel Phantomhive (Black Butler)"
+    },
+    {
+      "id": 43,
+      "quote": "Being kind is not always the best way to live.",
+      "author": "L (Death Note)"
+    },
+    {
+      "id": 44,
+      "quote": "The past is in the past! Now is the time to look toward the future!",
+      "author": "Usopp (One Piece)"
+    },
+    {
+      "id": 45,
+      "quote": "If you don't step forward, there's no way to know what the future holds.",
+      "author": "Rintarou Okabe (Steins;Gate)"
+    },
+    {
+      "id": 46,
+      "quote": "A true warrior doesn't need to believe in victory, he just has to fight for it.",
+      "author": "Shikamaru Nara (Naruto)"
+    },
+    {
+      "id": 47,
+      "quote": "No matter how deep the night, it always turns to day, eventually.",
+      "author": "Brook (One Piece)"
+    },
+    {
+      "id": 48,
+      "quote": "I want to be able to look back at my life and say, 'I gave it my all.'",
+      "author": "Kenji Miyazawa (Bungou Stray Dogs)"
+    },
+    {
+      "id": 49,
+      "quote": "Mistakes are not a sign of weakness, they are a sign of growth.",
+      "author": "Toru Oikawa (Haikyuu!!)"
+    },
+    {
+      "id": 50,
+      "quote": "If you just shut your eyes and do it, you’ll get through it.",
+      "author": "Ryuko Matoi (Kill la Kill)"
+    },
+    {
+      "id": 51,
+      "quote": "Sometimes, the only thing you have to do is be there.",
+      "author": "Tohru Honda (Fruits Basket)"
+    },
+    {
+      "id": 52,
+      "quote": "What good are wings that cannot fly?",
+      "author": "Vicious (Cowboy Bebop)"
+    },
+    {
+      "id": 53,
+      "quote": "Do you have the courage to stand up and face your own darkness?",
+      "author": "Yusuke Urameshi (Yu Yu Hakusho)"
+    },
+    {
+      "id": 54,
+      "quote": "Sometimes I feel like I'm a failure. Like there's no hope for me.",
+      "author": "Shinji Ikari (Neon Genesis Evangelion)"
+    },
+    {
+      "id": 55,
+      "quote": "It is not a matter of can or cannot. There are some things in life you just do.",
+      "author": "Kyohei Kadota (Durarara!!)"
+    },
+    {
+      "id": 56,
+      "quote": "Life is not a game. It is a competition.",
+      "author": "Light Yagami (Death Note)"
+    },
+    {
+      "id": 57,
+      "quote": "If you believe in yourself, you don't have to be afraid of anything.",
+      "author": "Shino Asada/Sinon (Sword Art Online)"
+    },
+    {
+      "id": 58,
+      "quote": "Don't live your life regretting things. It's okay to make mistakes, as long as you learn from them.",
+      "author": "Rin Okumura (Blue Exorcist)"
+    },
+    {
+      "id": 59,
+      "quote": "If you don't like something, change it. If you can't change it, change your attitude.",
+      "author": "Maya Angelou (Attributed, popular in anime communities)"
+    },
+    {
+      "id": 60,
+      "quote": "We may be imperfect, but we are perfect together.",
+      "author": "Yui Hirasawa (K-On!)"
+    },
+    {
+      "id": 61,
+      "quote": "Be strong enough to be gentle, and wise enough to be kind.",
+      "author": "Zuko (Avatar: The Last Airbender - *Western Animated, highly popular in this genre*)"
+    },
+    {
+      "id": 62,
+      "quote": "If you truly want to make a difference, you must be prepared to make sacrifices.",
+      "author": "Itachi Uchiha (Naruto)"
+    },
+    {
+      "id": 63,
+      "quote": "Life is more than just winning or losing.",
+      "author": "Gon Freecss (Hunter x Hunter)"
+    },
+    {
+      "id": 64,
+      "quote": "There’s no shame in falling down! The true shame is to not stand up again!",
+      "author": "Aomine Daiki (Kuroko's Basketball)"
+    },
+    {
+      "id": 65,
+      "quote": "The person who works hardest gets the most results.",
+      "author": "Rock Lee (Naruto)"
+    },
+    {
+      "id": 66,
+      "quote": "If you work hard enough, you can achieve anything.",
+      "author": "Mikasa Ackerman (Attack on Titan)"
+    },
+    {
+      "id": 67,
+      "quote": "The only thing we can do is live until the day we die.",
+      "author": "Vash the Stampede (Trigun)"
+    },
+    {
+      "id": 68,
+      "quote": "Sometimes, you have to accept the truth and move on.",
+      "author": "Edward Elric (Fullmetal Alchemist)"
+    },
+    {
+      "id": 69,
+      "quote": "I want to become strong enough to protect what I hold dear.",
+      "author": "Goku (Dragon Ball Z)"
+    },
+    {
+      "id": 70,
+      "quote": "A hungry man cannot eat his pride.",
+      "author": "Vinsmoke Sanji (One Piece)"
+    },
+    {
+      "id": 71,
+      "quote": "You can never tell how much a person is suffering.",
+      "author": "Kyoko Sakura (Puella Magi Madoka Magica)"
+    },
+    {
+      "id": 72,
+      "quote": "The world cannot be changed by the mind, but by the will.",
+      "author": "Madara Uchiha (Naruto)"
+    },
+    {
+      "id": 73,
+      "quote": "When you lose, you have to try harder.",
+      "author": "Saitama (One-Punch Man)"
+    },
+    {
+      "id": 74,
+      "quote": "Believe in the me that believes in you!",
+      "author": "Kamina (Gurren Lagann)"
+    },
+    {
+      "id": 75,
+      "quote": "Don't let yesterday take up too much of today.",
+      "author": "Sasaki Haise (Tokyo Ghoul)"
+    },
+    {
+      "id": 76,
+      "quote": "Protect the things you cherish.",
+      "author": "Sesshomaru (Inuyasha)"
+    },
+    {
+      "id": 77,
+      "quote": "If you believe in your dreams, you can do anything.",
+      "author": "Ash Ketchum (Pokémon)"
+    },
+    {
+      "id": 78,
+      "quote": "Giving up is never an option.",
+      "author": "Luffy (One Piece)"
+    },
+    {
+      "id": 79,
+      "quote": "The ones who are crazy enough to think that they can change the world are the ones who do.",
+      "author": "Konata Izumi (Lucky Star - *Paraphrasing Steve Jobs*)"
+    },
+    {
+      "id": 80,
+      "quote": "I don't need a weapon, I have myself.",
+      "author": "Spike Spiegel (Cowboy Bebop)"
+    },
+    {
+      "id": 81,
+      "quote": "There are no regrets in life, just lessons.",
+      "author": "Haruhi Suzumiya (The Melancholy of Haruhi Suzumiya)"
+    },
+    {
+      "id": 82,
+      "quote": "Sometimes, all you need is a little push.",
+      "author": "Koro-sensei (Assassination Classroom)"
+    },
+    {
+      "id": 83,
+      "quote": "If you want to live a life, you have to be ready to risk everything.",
+      "author": "Izaya Orihara (Durarara!!)"
+    },
+    {
+      "id": 84,
+      "quote": "A hero is someone who overcomes the adversity of fate.",
+      "author": "Yuno Gasai (Future Diary)"
+    },
+    {
+      "id": 85,
+      "quote": "Everything that has a beginning has an end.",
+      "author": "The Oracle (The Animatrix - *Based on the Matrix, but highly relevant*)"
+    },
+    {
+      "id": 86,
+      "quote": "You can’t win with just good intentions.",
+      "author": "Anya Forger (Spy x Family)"
+    },
+    {
+      "id": 87,
+      "quote": "Never give up on a dream just because of the time it will take to accomplish it.",
+      "author": "Jellal Fernandes (Fairy Tail)"
+    },
+    {
+      "id": 88,
+      "quote": "Even if we forget the faces of our friends, we will never forget the bonds that were carved into our souls.",
+      "author": "Yuzuru Otonashi (Angel Beats!)"
+    },
+    {
+      "id": 89,
+      "quote": "The stronger you are, the less you have to say.",
+      "author": "King (One-Punch Man)"
+    },
+    {
+      "id": 90,
+      "quote": "I'm not strong, but I want to be the one who decides my future.",
+      "author": "Yuki Nagato (The Melancholy of Haruhi Suzumiya)"
+    },
+    {
+      "id": 91,
+      "quote": "Fear isn't a bad thing. It means you know what to protect.",
+      "author": "Crona (Soul Eater)"
+    },
+    {
+      "id": 92,
+      "quote": "Revenge is just a childish wish. It’s better to focus on the future.",
+      "author": "Guts (Berserk)"
+    },
+    {
+      "id": 93,
+      "quote": "Even in the darkest of times, hope is not lost.",
+      "author": "Sakamoto (Sakamoto desu ga?)"
+    },
+    {
+      "id": 94,
+      "quote": "Don't let the fear of striking out keep you from playing the game.",
+      "author": "Kakeru Kurosawa (Space Brothers)"
+    },
+    {
+      "id": 95,
+      "quote": "The world is full of things we can’t see.",
+      "author": "Tōru Honda (Fruits Basket)"
+    },
+    {
+      "id": 96,
+      "quote": "Don't depend on others for your happiness.",
+      "author": "Shoto Todoroki (My Hero Academia)"
+    },
+    {
+      "id": 97,
+      "quote": "We only have one life. There is no time for regrets.",
+      "author": "Mustang (Fullmetal Alchemist)"
+    },
+    {
+      "id": 98,
+      "quote": "If you just work hard, you can surpass the smart guy.",
+      "author": "Rock Lee (Naruto)"
+    },
+    {
+      "id": 99,
+      "quote": "You can't rewind the past, but you can change the future.",
+      "author": "Subaru Natsuki (Re:Zero)"
+    },
+    {
+      "id": 100,
+      "quote": "My sun sets to rise again.",
+      "author": "Robert Browning"
+    }
+  ]
+}
