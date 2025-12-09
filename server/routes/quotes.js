@@ -9,6 +9,9 @@ const {
   searchQuotes
 } = require('../utils/helpers');
 
+router.get('/quotes',(req,res)=>{
+  res.json("hello");
+})
 // Random quote from all themes
 router.get('/quotesrandom', (req, res) => {
   const allQuotes = loadAllQuotes();
