@@ -31,12 +31,13 @@
     box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
   }
 
-  /* Rotating gradient border button */
+  /* Rotating gradient border button with glow */
   .gradient-border-btn {
     position: relative;
     background: black;
     border-radius: 1rem;
     padding: 2px;
+    filter: drop-shadow(0 0 20px rgba(255, 100, 255, 0.5));
   }
 
   .gradient-border-btn::before {
@@ -58,6 +59,7 @@
     background-size: 400% 400%;
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask-composite: exclude;
     animation: rotate-gradient 3s linear infinite;
   }
@@ -67,6 +69,47 @@
     background: black;
     border-radius: calc(1rem - 2px);
     padding: 1rem 2rem;
+    z-index: 1;
+  }
+
+  /* Smaller version for secondary buttons */
+  .gradient-border-btn-sm {
+    position: relative;
+    background: black;
+    border-radius: 0.75rem;
+    padding: 2px;
+    filter: drop-shadow(0 0 15px rgba(255, 100, 255, 0.4));
+  }
+
+  .gradient-border-btn-sm::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 0.75rem;
+    padding: 2px;
+    background: linear-gradient(45deg,
+        #ff0000,
+        #ff7300,
+        #fffb00,
+        #48ff00,
+        #00ffd5,
+        #002bff,
+        #7a00ff,
+        #ff00c8,
+        #ff0000);
+    background-size: 400% 400%;
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    animation: rotate-gradient 3s linear infinite;
+  }
+
+  .gradient-border-btn-sm-inner {
+    position: relative;
+    background: black;
+    border-radius: calc(0.75rem - 2px);
+    padding: 0.5rem 1rem;
     z-index: 1;
   }
 }

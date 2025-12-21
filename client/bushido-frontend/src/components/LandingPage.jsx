@@ -1,6 +1,17 @@
 import { useState, useEffect } from 'react';
 
 export default function LandingPage({ setCurrentPage, isDark }) {
+    const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
+
+    useEffect(() => {
+        const handleMouseMove = (e) => {
+            setMousePosition({ x: e.clientX, y: e.clientY });
+        };
+
+        window.addEventListener('mousemove', handleMouseMove);
+        return () => window.removeEventListener('mousemove', handleMouseMove);
+    }, []);
+
     return (
         <div className="min-h-screen pt-16">
             {/* Hero Section */}
@@ -11,27 +22,40 @@ export default function LandingPage({ setCurrentPage, isDark }) {
                     }`}></div>
                 <div className="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48ZGVmcz48cGF0dGVybiBpZD0iZ3JpZCIgd2lkdGg9IjQwIiBoZWlnaHQ9IjQwIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNIDQwIDAgTCAwIDAgMCA0MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJyZ2JhKDI1NSwyNTUsMjU1LDAuMDMpIiBzdHJva2Utd2lkdGg9IjEiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZ3JpZCkiLz48L3N2Zz4=')] opacity-40"></div>
 
-                <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="max-w-4xl animate-fade-in-up">
+                {/* Mouse follower effect */}
+                <div
+                    className="absolute w-96 h-96 rounded-full pointer-events-none transition-all duration-300 ease-out"
+                    style={{
+                        left: mousePosition.x - 192,
+                        top: mousePosition.y - 192,
+                        background: isDark
+                            ? 'radial-gradient(circle, rgba(255,255,255,0.03) 0%, transparent 70%)'
+                            : 'radial-gradient(circle, rgba(0,0,0,0.02) 0%, transparent 70%)',
+                    }}
+                />
+
+                <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <div className="max-w-4xl mx-auto animate-fade-in-up">
                         <h1 className={`text-5xl sm:text-7xl font-bold mb-6 leading-tight ${isDark ? 'text-white text-glow' : 'text-black'
                             }`}>
                             Add Powerful Quotes to Your App in Seconds
                         </h1>
-                        <p className={`text-xl sm:text-2xl mb-8 max-w-3xl mx-auto ${isDark ? 'text-gray-300' : 'text-gray-600'}`}>
-                            Simple, powerful, and free quotes API for your applications.
-                            Get inspirational quotes with just one API call.
+                        <p className={`text-xl sm:text-2xl mb-8 leading-relaxed ${isDark ? 'text-gray-300' : 'text-gray-600'}`}>
+                            Free REST API delivering inspirational quotes from 10+ categories.
+                            No authentication, no rate limits—just copy, paste, and ship.
                         </p>
 
-                        <div className="flex flex-col sm:flex-row gap-4">
-                            <button
-                                onClick={() => setCurrentPage('docs')}
-                                className={`px-8 py-4 font-semibold rounded-2xl transition-all duration-300 transform hover:scale-105 ${isDark
-                                    ? 'bg-white text-black shadow-lg shadow-white/20 hover:shadow-xl hover:shadow-white/30'
-                                    : 'bg-black text-white shadow-lg shadow-black/20 hover:shadow-xl hover:shadow-black/30'
-                                    }`}
-                            >
-                                Get Started →
-                            </button>
+                        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
+                            {/* Animated gradient border button */}
+                            <div className="gradient-border-btn">
+                                <button
+                                    onClick={() => setCurrentPage('docs')}
+                                    className="gradient-border-btn-inner text-white font-semibold transition-all duration-300 hover:scale-105 w-full"
+                                >
+                                    Get Started →
+                                </button>
+                            </div>
+
                             <a
                                 href="https://github.com/yourusername/bushido"
                                 target="_blank"
