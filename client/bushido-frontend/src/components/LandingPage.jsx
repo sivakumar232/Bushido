@@ -124,7 +124,7 @@ export default function LandingPage({ setCurrentPage, isDark }) {
             </section>
 
             {/* Quick Start Section */}
-            <section className={`py-20 ${isDark ? 'bg-black/20' : 'bg-gray-50/50'}`}>
+            <section className={`py-20 ${isDark ? 'bg-black' : 'bg-gray-50/50'}`}>
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <h2 className={`text-4xl font-bold text-center mb-16 ${isDark ? 'text-white' : 'text-black'}`}>
                         Quick Start
@@ -175,7 +175,7 @@ function QuoteOfTheDay({ isDark }) {
 
     if (loading) {
         return (
-            <section className={`py-16 ${isDark ? 'bg-black/20' : 'bg-white'}`}>
+            <section className={`py-16 ${isDark ? 'bg-black' : 'bg-white'}`}>
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <div className="animate-pulse">
                         <div className={`h-6 ${isDark ? 'bg-gray-700' : 'bg-gray-200'} rounded-2xl w-3/4 mx-auto mb-4`}></div>
@@ -189,10 +189,10 @@ function QuoteOfTheDay({ isDark }) {
     if (!quote) return null;
 
     return (
-        <section className={`py-16 ${isDark ? 'bg-black/20' : 'bg-white'}`}>
+        <section className={`py-16 ${isDark ? 'bg-black' : 'bg-white'}`}>
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className={`p-8 md:p-12 rounded-3xl border-2 transition-all ${isDark
-                    ? 'bg-gradient-to-br from-gray-900/50 to-black/40 border-white/10 elegant-glow'
+                    ? 'bg-gray-900/50 border-white/10 elegant-glow'
                     : 'bg-gradient-to-br from-gray-50 to-white border-gray-200 shadow-xl'
                     }`}>
                     <div className="text-center">
@@ -218,7 +218,7 @@ function QuoteOfTheDay({ isDark }) {
 function FeatureCard({ isDark, icon, title, description }) {
     return (
         <div className={`group p-8 rounded-3xl border-2 transition-all duration-300 hover:transform hover:scale-105 ${isDark
-            ? 'bg-black/30 border-white/10 hover:bg-black/50 hover:border-white/20 hover:shadow-lg hover:shadow-white/10'
+            ? 'bg-gray-900/50 border-white/10 hover:bg-gray-900/80 hover:border-white/20 hover:shadow-lg hover:shadow-white/10'
             : 'bg-white border-gray-100 hover:bg-gray-50 hover:border-gray-300 hover:shadow-xl'
             }`}>
             <div className={`w-12 h-12 mb-4 group-hover:scale-110 transition-transform duration-300 ${isDark ? 'text-white' : 'text-black'
@@ -284,9 +284,9 @@ func main() {
     ];
 
     return (
-        <div className={`rounded-3xl overflow-hidden border-2 ${isDark ? 'bg-black/50 border-white/10' : 'bg-white border-gray-200 shadow-lg'
+        <div className={`rounded-3xl overflow-hidden border-2 ${isDark ? 'bg-gray-900/50 border-white/10' : 'bg-white border-gray-200 shadow-lg'
             }`}>
-            <div className={`px-6 py-4 border-b-2 flex items-center justify-between ${isDark ? 'bg-black/30 border-white/10' : 'bg-gray-50 border-gray-200'
+            <div className={`px-6 py-4 border-b-2 flex items-center justify-between ${isDark ? 'bg-gray-900/80 border-white/10' : 'bg-gray-50 border-gray-200'
                 }`}>
                 <span className={`text-sm font-semibold ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
                     Example Request
