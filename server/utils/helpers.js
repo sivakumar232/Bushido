@@ -18,7 +18,7 @@ const loadAllQuotes = () => {
     }
 
     const quotesDir = path.join(__dirname, '..', 'quotes');
-    
+
     if (!fs.existsSync(quotesDir)) {
         console.error(`Error: Quotes directory not found at ${quotesDir}. Returning empty array.`);
         return [];
@@ -33,15 +33,15 @@ const loadAllQuotes = () => {
         try {
             const theme = file.replace('.json', '');
             const parsedObject = JSON.parse(fs.readFileSync(path.join(quotesDir, file), 'utf-8'));
-            
+
             // 💡 CRITICAL FIX HERE: Get the array which is the value of the first key.
             // Example: parsedObject = { "discipline_quotes": [...] }
             // We get the array by getting the value of the first key.
-            const dataArray = Object.values(parsedObject)[0]; 
-            
+            const dataArray = Object.values(parsedObject)[0];
+
             if (Array.isArray(dataArray)) {
-                dataArray.forEach(q => allQuotes.push({ 
-                    ...q, 
+                dataArray.forEach(q => allQuotes.push({
+                    ...q,
                     theme // Add the theme name (e.g., 'discipline') to the quote object
                 }));
             } else {
@@ -65,14 +65,14 @@ const loadAllQuotes = () => {
 
 const loadQuotesByTheme = (theme) => {
     const filePath = path.join(__dirname, '..', 'quotes', `${theme}.json`);
-    
+
     if (!fs.existsSync(filePath)) return null;
 
     try {
-        const parsedObject = JSON.parse(fs.readFileSync(filePath, 'utf-8')); 
-        
+        const parsedObject = JSON.parse(fs.readFileSync(filePath, 'utf-8'));
+
         // 💡 CRITICAL FIX HERE: Extract the inner array
-        const dataArray = Object.values(parsedObject)[0]; 
+        const dataArray = Object.values(parsedObject)[0];
 
         return Array.isArray(dataArray) ? dataArray : null;
 
@@ -91,7 +91,7 @@ const formatQuote = (quoteObj) => {
     // Crucial check to prevent 'Cannot read properties of undefined' error
     if (!quoteObj || !quoteObj.quote || !quoteObj.author) {
         console.error("Attempted to format an invalid quote object:", quoteObj);
-        return null; 
+        return null;
     }
 
     // 💡 MODIFIED: Only return the quote text (q) and the author (a)
@@ -107,14 +107,14 @@ const formatQuote = (quoteObj) => {
  */
 const getQuoteOfTheDay = () => {
     const allQuotes = loadAllQuotes(); // Retrieves from cache (fast)
-    
+
     if (allQuotes.length === 0) return null;
 
     const today = new Date();
     // Use UTC time components to ensure the QOD is the same for all users globally
     const seed = today.getUTCDate() + today.getUTCMonth() + today.getUTCFullYear();
     const index = seed % allQuotes.length;
-    
+
     return allQuotes[index];
 };
 
@@ -131,7 +131,7 @@ const getAuthors = () => {
     const allQuotes = loadAllQuotes(); // Retrieves from cache (fast)
     const authorSet = new Set();
     allQuotes.forEach(q => authorSet.add(q.author));
-    
+
     // Process and store the author list in cache
     cachedAuthors = Array.from(authorSet).map(a => ({
         a,
@@ -151,23 +151,60 @@ const getAuthors = () => {
  */
 const searchQuotes = (query, field = 'quote') => {
     const allQuotes = loadAllQuotes(); // Retrieves from cache (fast)
-    
+
     const results = allQuotes.filter(q => {
         // Simple case-insensitive inclusion search
         const value = q[field] || ''; // Use empty string if field is missing to prevent crash
         return value.toLowerCase().includes(query.toLowerCase());
     });
-    
+
     return results;
+};
+
+/**
+ * Gets a list of all available themes/categories from the quotes directory.
+ * @returns {Array} Array of theme objects with name and quote count.
+ */
+const getAvailableThemes = () => {
+    const quotesDir = path.join(__dirname, '..', 'quotes');
+
+    if (!fs.existsSync(quotesDir)) {
+        console.error(`Error: Quotes directory not found at ${quotesDir}.`);
+        return [];
+    }
+
+    const files = fs.readdirSync(quotesDir);
+    const themes = [];
+
+    files.forEach(file => {
+        if (!file.endsWith('.json')) return;
+
+        try {
+            const theme = file.replace('.json', '');
+            const quotes = loadQuotesByTheme(theme);
+
+            themes.push({
+                name: theme,
+                displayName: theme.charAt(0).toUpperCase() + theme.slice(1),
+                count: quotes ? quotes.length : 0,
+                endpoint: `/api/quotes/random/${theme}`
+            });
+        } catch (e) {
+            console.error(`Error loading theme ${file}:`, e.message);
+        }
+    });
+
+    return themes;
 };
 
 // --- MODULE EXPORTS (MUST BE LAST) ---
 // This exports all the functions defined above.
 module.exports = {
-  loadAllQuotes,
-  loadQuotesByTheme,
-  formatQuote,
-  getQuoteOfTheDay,
-  getAuthors,
-  searchQuotes
+    loadAllQuotes,
+    loadQuotesByTheme,
+    formatQuote,
+    getQuoteOfTheDay,
+    getAuthors,
+    searchQuotes,
+    getAvailableThemes
 };
