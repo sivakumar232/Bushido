@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import { API_BASE_URL } from '../config';
 
 export default function LandingPage({ setCurrentPage, isDark }) {
     const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -164,7 +165,7 @@ function QuoteOfTheDay({ isDark }) {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        fetch('http://localhost:3000/api/quotes/quoteoftheday')
+        fetch(`${API_BASE_URL}/quotes/quoteoftheday`)
             .then(res => res.json())
             .then(data => {
                 setQuote(data.data);
@@ -235,26 +236,26 @@ function MultiLanguageCodeExample({ isDark }) {
     const [selectedLanguage, setSelectedLanguage] = useState('javascript');
 
     const codeExamples = {
-        javascript: `fetch('http://localhost:3000/api/quotes/random')
+        javascript: `fetch('${API_BASE_URL}/quotes/random')
   .then(res => res.json())
   .then(data => console.log(data));`,
         python: `import requests
 
 response = requests.get(
-    'http://localhost:3000/api/quotes/random'
+    '${API_BASE_URL}/quotes/random'
 )
 print(response.json())`,
-        curl: `curl http://localhost:3000/api/quotes/random`,
+        curl: `curl ${API_BASE_URL}/quotes/random`,
         php: `<?php
 $response = file_get_contents(
-    'http://localhost:3000/api/quotes/random'
+    '${API_BASE_URL}/quotes/random'
 );
 $data = json_decode($response, true);
 print_r($data);`,
         ruby: `require 'net/http'
 require 'json'
 
-uri = URI('http://localhost:3000/api/quotes/random')
+uri = URI('${API_BASE_URL}/quotes/random')
 response = Net::HTTP.get(uri)
 data = JSON.parse(response)
 puts data`,
@@ -267,7 +268,7 @@ import (
 )
 
 func main() {
-    resp, _ := http.Get("http://localhost:3000/api/quotes/random")
+    resp, _ := http.Get("${API_BASE_URL}/quotes/random")
     var data map[string]interface{}
     json.NewDecoder(resp.Body).Decode(&data)
     fmt.Println(data)
