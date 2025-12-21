@@ -25,22 +25,15 @@ git push -u origin main
 2.  Click **"Add New..."** button (top right) -> Select **"Project"**.
 3.  Find your `Bushido` repository in the list and click **"Import"**.
 
-### 3. Configure Project Settings (CRITICAL STEP)
-You will see a "Configure Project" screen.
-1.  **Project Name**: Enter `bushido-api` (or whatever you prefer).
-2.  **Framework Preset**: It might say "Other" or "Vite". Stick with **"Other"** or **Nothing** (since this is a custom Express API).
-3.  **Root Directory**: 
-    *   Click **"Edit"** next to Root Directory.
-    *   Select the `server` folder from the list.
-    *   Click **"Continue"**.
-    *(This tells Vercel that this deployment is ONLY for the backend code, preventing it from trying to build the react app)*.
+### 3. Configure Project Settings (CRITICAL STEPS)
+...
+    *   **Environment Variables**:
+        *   Key: `VITE_API_URL`
+        *   Value: `https://bushido-ivory.vercel.app` 
+        > [!IMPORTANT]
+        > **MUST** include the `https://` prefix. If you omit it, the browser will treat it as a relative path and the API calls will fail.
 
-### 4. Deploy
-1.  Click the **"Deploy"** button.
-2.  Wait for the build to finish (it should be very fast, < 1 min).
-3.  Once done, you will see a screenshot of your project.
-4.  Click on the **Domain** link (e.g., `https://bushido-api.vercel.app`).
-    *   You should see the JSON welcome message: `{"name":"Bushido Quotes API", ...}`.
+4.  **Redeploy**: If you added the variable after your first deployment, you must go to the **Deployments** tab and click **Redeploy** for the changes to take effect.
 
 ### 5. Config Check
 Vercel automatically uses the `vercel.json` file I created for you in the `server` directory to know how to run the express app.
