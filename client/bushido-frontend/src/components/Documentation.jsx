@@ -173,7 +173,7 @@ export default function Documentation({ isDark }) {
                                 Markdown Embed Code:
                             </p>
                             <code className={`text-sm font-mono ${isDark ? 'text-gray-300' : 'text-gray-700'}`}>
-                                ![Quote](https://bushido-api.vercel.app/api/quotes/quoteoftheday/svg)
+                                ![Quote](https://bushido-api.onrender.com/api/quotes/quoteoftheday/svg)
                             </code>
                         </div>
                     </div>
