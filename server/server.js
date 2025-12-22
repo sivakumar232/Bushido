@@ -13,13 +13,22 @@ app.get('/', (req, res) => {
     version: '1.0.0',
     description: 'A comprehensive quotes API with various themes and categories',
     endpoints: {
-      themes: '/api/quotes/themes',
-      random: '/api/quotes/random',
-      randomByTheme: '/api/quotes/random/:theme',
-      quoteOfTheDay: '/api/quotes/quoteoftheday',
-      authors: '/api/quotes/authors',
-      byAuthor: '/api/quotes/author/:author',
-      search: '/api/quotes/search?keyword=YOUR_KEYWORD'
+      json: {
+        themes: '/api/quotes/themes',
+        random: '/api/quotes/random',
+        randomByTheme: '/api/quotes/random/:theme',
+        quoteOfTheDay: '/api/quotes/quoteoftheday',
+        authors: '/api/quotes/authors',
+        byAuthor: '/api/quotes/author/:author',
+        search: '/api/quotes/search?keyword=YOUR_KEYWORD'
+      },
+      svg: {
+        random: '/api/quotes/random/svg',
+        randomByTheme: '/api/quotes/random/:theme/svg',
+        quoteOfTheDay: '/api/quotes/quoteoftheday/svg',
+        byAuthor: '/api/quotes/author/:author/svg',
+        note: 'SVG endpoints support ?theme=dark&width=800 query parameters'
+      }
     },
     documentation: 'https://github.com/sivakumar232/bushido'
   });

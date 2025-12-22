@@ -58,7 +58,7 @@ export default function LandingPage({ setCurrentPage, isDark }) {
                             </div>
 
                             <a
-                                href="https://github.com/yourusername/bushido"
+                                href="https://github.com/sivakumar232/Bushido"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className={`px-8 py-4 font-semibold rounded-2xl border-2 transition-all duration-300 ${isDark
@@ -152,7 +152,7 @@ export default function LandingPage({ setCurrentPage, isDark }) {
             {/* Footer */}
             <footer className={`py-12 border-t ${isDark ? 'border-white/10' : 'border-gray-200'}`}>
                 <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center ${isDark ? 'text-gray-400' : 'text-gray-600'}`}>
-                    <p>Built with ❤️ by Bushido Team</p>
+                    <p>Built with ❤️ by <a href="https://sivakumarportfolio.vercel.app/"> <span className='text-blue-500 cursor'>@sivakumar</span></a></p>
                     <p className="mt-2 text-sm">Open source and free forever</p>
                 </div>
             </footer>

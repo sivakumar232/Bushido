@@ -9,6 +9,7 @@ const {
   searchQuotes,
   getAvailableThemes
 } = require('../utils/helpers');
+const { generateQuoteSVG } = require('../utils/svgGenerator');
 
 // Helper function to create consistent API responses
 const apiResponse = (success, data, message = '') => {
@@ -42,6 +43,35 @@ router.get('/quotes/random', (req, res) => {
     res.json(apiResponse(true, quote, 'Random quote retrieved successfully'));
   } catch (error) {
     res.status(500).json(apiResponse(false, null, 'Error retrieving random quote'));
+  }
+});
+
+// ============================================
+// SVG ENDPOINTS - Must come before :theme routes
+// ============================================
+
+// Random quote as SVG
+router.get('/quotes/random/svg', (req, res) => {
+  try {
+    const allQuotes = loadAllQuotes();
+    if (!allQuotes || allQuotes.length === 0) {
+      return res.status(404).send('<svg><text>No quotes available</text></svg>');
+    }
+
+    const randomIndex = Math.floor(Math.random() * allQuotes.length);
+    const quote = formatQuote(allQuotes[randomIndex]);
+
+    const theme = req.query.theme || 'light';
+    const width = parseInt(req.query.width) || 800;
+
+    const svg = generateQuoteSVG(quote, { theme, width });
+
+    res.setHeader('Content-Type', 'image/svg+xml');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.send(svg);
+  } catch (error) {
+    console.error('Error generating SVG:', error);
+    res.status(500).send('<svg><text>Error generating quote</text></svg>');
   }
 });
 
@@ -127,5 +157,84 @@ router.get('/quotes/search', (req, res) => {
     res.status(500).json(apiResponse(false, null, 'Error searching quotes'));
   }
 });
+
+// Quote of the day as SVG
+router.get('/quotes/quoteoftheday/svg', (req, res) => {
+  try {
+    const quote = getQuoteOfTheDay();
+
+    if (!quote) {
+      return res.status(404).send('<svg><text>Quote of the day not available</text></svg>');
+    }
+
+    const formattedQuote = formatQuote(quote);
+    const theme = req.query.theme || 'light';
+    const width = parseInt(req.query.width) || 800;
+
+    const svg = generateQuoteSVG(formattedQuote, { theme, width });
+
+    res.setHeader('Content-Type', 'image/svg+xml');
+    res.setHeader('Cache-Control', 'public, max-age=86400');
+    res.send(svg);
+  } catch (error) {
+    console.error('Error generating SVG:', error);
+    res.status(500).send('<svg><text>Error generating quote</text></svg>');
+  }
+});
+
+// Random quote by author as SVG
+router.get('/quotes/author/:author/svg', (req, res) => {
+  try {
+    const authorName = req.params.author.replace(/-/g, ' ');
+    const results = searchQuotes(authorName, 'author');
+
+    if (results.length === 0) {
+      return res.status(404).send(`<svg><text>No quotes found for author '${authorName}'</text></svg>`);
+    }
+
+    const randomIndex = Math.floor(Math.random() * results.length);
+    const formattedQuote = formatQuote(results[randomIndex]);
+
+    const theme = req.query.theme || 'light';
+    const width = parseInt(req.query.width) || 800;
+
+    const svg = generateQuoteSVG(formattedQuote, { theme, width });
+
+    res.setHeader('Content-Type', 'image/svg+xml');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.send(svg);
+  } catch (error) {
+    console.error('Error generating SVG:', error);
+    res.status(500).send('<svg><text>Error generating quote</text></svg>');
+  }
+});
+
+// Random quote from a specific theme as SVG
+router.get('/quotes/random/:theme/svg', (req, res) => {
+  try {
+    const { theme } = req.params;
+    const quotes = loadQuotesByTheme(theme);
+
+    if (!quotes || quotes.length === 0) {
+      return res.status(404).send(`<svg><text>Theme '${theme}' not found</text></svg>`);
+    }
+
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+    const quote = formatQuote(quotes[randomIndex]);
+
+    const svgTheme = req.query.theme || 'light';
+    const width = parseInt(req.query.width) || 800;
+
+    const svg = generateQuoteSVG(quote, { theme: svgTheme, width });
+
+    res.setHeader('Content-Type', 'image/svg+xml');
+    res.setHeader('Cache-Control', 'public, max-age=3600');
+    res.send(svg);
+  } catch (error) {
+    console.error('Error generating SVG:', error);
+    res.status(500).send('<svg><text>Error generating quote</text></svg>');
+  }
+});
+
 
 module.exports = router;
